@@ -1,0 +1,87 @@
+name: Desktop app
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ['v*']
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'engine/**'
+      - 'site/vendor/**'
+      - 'site/fonts/**'
+      - 'site/mark.svg'
+      - 'config/words.txt'
+      - '.github/workflows/build.yml'
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: windows-2022
+            target: x86_64-pc-windows-msvc
+          - platform: macos-14
+            target: universal-apple-darwin
+          # The oldest Ubuntu that is supported, so the package also opens on newer ones.
+          - platform: ubuntu-22.04
+            target: x86_64-unknown-linux-gnu
+    runs-on: ${{ matrix.platform }}
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: app
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target == 'universal-apple-darwin' && 'aarch64-apple-darwin,x86_64-apple-darwin' || matrix.target }}
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri
+
+      - name: Linux libraries
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev build-essential curl wget file libssl-dev libayatana-appindicator3-dev librsvg2-dev patchelf
+
+      - run: npm ci
+
+      # Stops when a copied engine file differs from the tested one.
+      - run: node scripts/sync-assets.mjs
+
+      - name: Unit tests
+        run: cargo test --lib --manifest-path src-tauri/Cargo.toml
+
+      - name: Build
+        env:
+          APPIMAGE_EXTRACT_AND_RUN: '1'
+        run: npx tauri build --target ${{ matrix.target }}
+
+      - name: Checksums
+        run: |
+          mkdir -p ../out
+          find "src-tauri/target/${{ matrix.target }}/release/bundle" -type f \( -name '*.exe' -o -name '*.dmg' -o -name '*.deb' -o -name '*.AppImage' \) -exec cp {} ../out/ \;
+          cd ../out
+          test -n "$(ls)"
+          if command -v sha256sum > /dev/null; then sha256sum * > "SHA256SUMS-${{ runner.os }}.txt"; else shasum -a 256 * > "SHA256SUMS-${{ runner.os }}.txt"; fi
+          cat SHA256SUMS-*.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smudgel-${{ runner.os }}
+          if-no-files-found: error
+          path: out/

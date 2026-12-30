@@ -1,0 +1,12 @@
+{
+  "name": "Smudgel",
+  "appId": "app.smudgel.desktop",
+  "fileEnding": "smudgel",
+  "studioUrl": "https://smudgel.com",
+  "versionUrl": "",
+  "ownDrawingPass": {
+    "enabled": false,
+    "priceUsd": null,
+    "receiptPublicKey": ""
+  }
+}

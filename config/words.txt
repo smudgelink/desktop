@@ -1,0 +1,861 @@
+# key | English | 中文 | 한국어 | 日本語      {name} is the project name. Korean (이/가) pairs are chosen by the letter before them.
+title.home | Make an animal that follows your cursor | 做一只跟着光标走的动物 | 커서를 따라다니는 동물 만들기 | カーソルについてくる動物をつくる
+title.studio | Studio | 画室 | 스튜디오 | スタジオ
+title.gallery | Gallery | 画廊 | 갤러리 | ギャラリー
+title.download | Download the desktop app | 下载桌面应用 | 데스크톱 앱 다운로드 | デスクトップアプリのダウンロード
+title.docs | Docs | 说明 | 도움말 | 使い方
+title.contracts | Official addresses | 官方地址 | 공식 주소 | 公式アドレス
+title.check | Check a signature | 核对签名 | 서명 확인 | 署名をたしかめる
+title.visit | A visit | 来访 | 방문 | おたずね
+title.lost | Not here | 不在这里 | 여기 없어요 | ここにはいません
+title.rest | Asleep | 睡着了 | 자는 중 | おやすみ中
+desc | Pick an ink animal or draw your own, and it follows your cursor around the page. | 挑一只水墨小动物，或者自己画一只，它会在页面上跟着你的光标走。 | 잉크 동물을 고르거나 직접 그리면 페이지에서 커서를 따라다녀요. | インクの動物をえらぶか自分でかくと、ページの中でカーソルについてきます。
+load | Inking the animal | 正在给动物上墨 | 동물에 잉크를 칠하는 중 | 動物にインクを入れています
+skip | Skip to the page | 跳到正文 | 본문으로 이동 | 本文へ進む
+nav | Main menu | 主菜单 | 주 메뉴 | メインメニュー
+nav.studio | Studio | 画室 | 스튜디오 | スタジオ
+nav.gallery | Gallery | 画廊 | 갤러리 | ギャラリー
+nav.download | Download | 下载 | 다운로드 | ダウンロード
+nav.docs | Docs | 说明 | 도움말 | 使い方
+nav.contracts | Official addresses | 官方地址 | 공식 주소 | 公式アドレス
+nav.check | Check a signature | 核对签名 | 서명 확인 | 署名をたしかめる
+menu | Menu | 菜单 | 메뉴 | メニュー
+menu.close | Close | 关闭 | 닫기 | とじる
+hide | Hide animal | 藏起动物 | 동물 숨기기 | 動物をかくす
+show | Show animal | 叫出动物 | 동물 부르기 | 動物をよぶ
+lang | Language | 语言 | 언어 | 言語
+bed.morning | Good morning | 早上好 | 좋은 아침 | おはよう
+bed.afternoon | Good afternoon | 下午好 | 좋은 오후 | こんにちは
+bed.evening | Good evening | 晚上好 | 좋은 저녁 | こんばんは
+bed.night | Good night | 晚安 | 잘 자요 | おやすみ
+foot.private | Your animal is kept in this browser. What you type in Ask goes to an AI service, which turns it into an animal. | 你的动物保存在这个浏览器里。你在许愿框里写的话会发给一个 AI 服务，由它变成动物。 | 동물은 이 브라우저에 저장돼요. 소원 칸에 쓴 글은 AI 서비스로 보내져 동물이 됩니다. | 動物はこのブラウザに保存されます。お願いに書いた言葉はAIサービスに送られ、動物になります。
+wait | One moment | 稍等 | 잠시만요 | 少しお待ちください
+copy | Copy | 复制 | 복사 | コピー
+copied | Copied | 已复制 | 복사했어요 | コピーしました
+nocopy | Select it and copy by hand | 请手动选中复制 | 직접 선택해서 복사해 주세요 | 選んで手でコピーしてください
+noname | No name | 没有名字 | 이름 없음 | 名前なし
+cursor | cursor | 光标 | 커서 | カーソル
+finger | finger | 手指 | 손가락 | 指
+verb.on | {who} is following your {it}. | {who}正跟着你的{it}。 | {who}(이/가) {it}(을/를) 따라다녀요. | {who}が{it}についてきます。
+verb.will | {who} will follow your {it}. | {who}会跟着你的{it}。 | {who}(이/가) {it}(을/를) 따라갈 거예요. | {who}が{it}についていきます。
+verb.watch | {who} is watching your {it}. | {who}正看着你的{it}。 | {who}(이/가) {it}(을/를) 보고 있어요. | {who}が{it}を見ています。
+verb.hidden | Nothing is following your {it}. | 没有动物跟着你的{it}。 | 아무도 {it}(을/를) 따라오지 않아요. | {it}についてくる動物はいません。
+who.yours | Your drawing | 你画的动物 | 직접 그린 동물 | あなたの絵
+who.plain | {animal} | 一只{animal} | {animal} | {animal}
+who.coat | {coat} {animal} | 一只{coat}的{animal} | {coat} {animal} | {coat}の{animal}
+a.cat | cat | 猫 | 고양이 | ネコ
+a.dog | dog | 狗 | 강아지 | イヌ
+a.mouse | mouse | 老鼠 | 생쥐 | ネズミ
+a.rabbit | rabbit | 兔子 | 토끼 | ウサギ
+a.duck | duck | 鸭子 | 오리 | アヒル
+a.frog | frog | 青蛙 | 개구리 | カエル
+a.capybara | capybara | 水豚 | 카피바라 | カピバラ
+a.spider | spider | 蜘蛛 | 거미 | クモ
+a.butterfly | butterfly | 蝴蝶 | 나비 | チョウ
+a.moth | moth | 飞蛾 | 나방 | ガ
+a.bat | bat | 蝙蝠 | 박쥐 | コウモリ
+a.bee | bee | 蜜蜂 | 꿀벌 | ミツバチ
+a.wasp | wasp | 黄蜂 | 말벌 | スズメバチ
+a.fly | fly | 苍蝇 | 파리 | ハエ
+a.firefly | firefly | 萤火虫 | 반딧불이 | ホタル
+a.dragonfly | dragonfly | 蜻蜓 | 잠자리 | トンボ
+a.ladybug | ladybug | 瓢虫 | 무당벌레 | テントウムシ
+a.beetle | beetle | 甲虫 | 딱정벌레 | カブトムシ
+a.ant | ant | 蚂蚁 | 개미 | アリ
+a.cricket | cricket | 蟋蟀 | 귀뚜라미 | コオロギ
+a.owl | owl | 猫头鹰 | 부엉이 | フクロウ
+a.penguin | penguin | 企鹅 | 펭귄 | ペンギン
+a.chicken | chicken | 母鸡 | 닭 | ニワトリ
+a.rooster | rooster | 公鸡 | 수탉 | おんどり
+a.chick | chick | 小鸡 | 병아리 | ヒヨコ
+a.parrot | parrot | 鹦鹉 | 앵무새 | オウム
+a.crow | crow | 乌鸦 | 까마귀 | カラス
+a.pigeon | pigeon | 鸽子 | 비둘기 | ハト
+a.eagle | eagle | 老鹰 | 독수리 | ワシ
+a.swan | swan | 天鹅 | 백조 | ハクチョウ
+a.flamingo | flamingo | 火烈鸟 | 홍학 | フラミンゴ
+a.ostrich | ostrich | 鸵鸟 | 타조 | ダチョウ
+a.peacock | peacock | 孔雀 | 공작 | クジャク
+a.turkey | turkey | 火鸡 | 칠면조 | シチメンチョウ
+a.fox | fox | 狐狸 | 여우 | キツネ
+a.wolf | wolf | 狼 | 늑대 | オオカミ
+a.bear | bear | 熊 | 곰 | クマ
+a.polar_bear | polar bear | 北极熊 | 북극곰 | シロクマ
+a.panda | panda | 熊猫 | 판다 | パンダ
+a.red_panda | red panda | 小熊猫 | 레서판다 | レッサーパンダ
+a.raccoon | raccoon | 浣熊 | 너구리 | アライグマ
+a.skunk | skunk | 臭鼬 | 스컹크 | スカンク
+a.badger | badger | 獾 | 오소리 | アナグマ
+a.lion | lion | 狮子 | 사자 | ライオン
+a.tiger | tiger | 老虎 | 호랑이 | トラ
+a.leopard | leopard | 豹子 | 표범 | ヒョウ
+a.cheetah | cheetah | 猎豹 | 치타 | チーター
+a.elephant | elephant | 大象 | 코끼리 | ゾウ
+a.giraffe | giraffe | 长颈鹿 | 기린 | キリン
+a.zebra | zebra | 斑马 | 얼룩말 | シマウマ
+a.horse | horse | 马 | 말 | ウマ
+a.donkey | donkey | 驴 | 당나귀 | ロバ
+a.unicorn | unicorn | 独角兽 | 유니콘 | ユニコーン
+a.cow | cow | 奶牛 | 젖소 | ウシ
+a.pig | pig | 猪 | 돼지 | ブタ
+a.sheep | sheep | 绵羊 | 양 | ヒツジ
+a.goat | goat | 山羊 | 염소 | ヤギ
+a.deer | deer | 鹿 | 사슴 | シカ
+a.moose | moose | 驼鹿 | 무스 | ヘラジカ
+a.buffalo | buffalo | 水牛 | 물소 | スイギュウ
+a.camel | camel | 骆驼 | 낙타 | ラクダ
+a.llama | llama | 羊驼 | 라마 | ラマ
+a.hippo | hippo | 河马 | 하마 | カバ
+a.rhino | rhino | 犀牛 | 코뿔소 | サイ
+a.monkey | monkey | 猴子 | 원숭이 | サル
+a.gorilla | gorilla | 大猩猩 | 고릴라 | ゴリラ
+a.sloth | sloth | 树懒 | 나무늘보 | ナマケモノ
+a.koala | koala | 考拉 | 코알라 | コアラ
+a.kangaroo | kangaroo | 袋鼠 | 캥거루 | カンガルー
+a.squirrel | squirrel | 松鼠 | 다람쥐 | リス
+a.hamster | hamster | 仓鼠 | 햄스터 | ハムスター
+a.guinea_pig | guinea pig | 豚鼠 | 기니피그 | モルモット
+a.otter | otter | 水獭 | 수달 | カワウソ
+a.beaver | beaver | 河狸 | 비버 | ビーバー
+a.hedgehog | hedgehog | 刺猬 | 고슴도치 | ハリネズミ
+a.porcupine | porcupine | 豪猪 | 호저 | ヤマアラシ
+a.turtle | turtle | 乌龟 | 거북이 | カメ
+a.lizard | lizard | 蜥蜴 | 도마뱀 | トカゲ
+a.chameleon | chameleon | 变色龙 | 카멜레온 | カメレオン
+a.crocodile | crocodile | 鳄鱼 | 악어 | ワニ
+a.axolotl | axolotl | 六角恐龙 | 우파루파 | ウーパールーパー
+a.dinosaur | dinosaur | 恐龙 | 공룡 | 恐竜
+a.dragon | dragon | 龙 | 용 | ドラゴン
+a.fish | fish | 鱼 | 물고기 | サカナ
+a.goldfish | goldfish | 金鱼 | 금붕어 | キンギョ
+a.clownfish | clownfish | 小丑鱼 | 흰동가리 | クマノミ
+a.shark | shark | 鲨鱼 | 상어 | サメ
+a.whale | whale | 鲸鱼 | 고래 | クジラ
+a.dolphin | dolphin | 海豚 | 돌고래 | イルカ
+a.narwhal | narwhal | 独角鲸 | 일각돌고래 | イッカク
+a.pufferfish | pufferfish | 河豚 | 복어 | フグ
+a.seal | seal | 海豹 | 물개 | アザラシ
+a.snake | snake | 蛇 | 뱀 | ヘビ
+a.worm | worm | 蚯蚓 | 지렁이 | ミミズ
+a.caterpillar | caterpillar | 毛毛虫 | 애벌레 | イモムシ
+a.eel | eel | 鳗鱼 | 장어 | ウナギ
+a.octopus | octopus | 章鱼 | 문어 | タコ
+a.squid | squid | 鱿鱼 | 오징어 | イカ
+a.jellyfish | jellyfish | 水母 | 해파리 | クラゲ
+a.snail | snail | 蜗牛 | 달팽이 | カタツムリ
+a.crab | crab | 螃蟹 | 게 | カニ
+a.lobster | lobster | 龙虾 | 바닷가재 | ロブスター
+a.animal | animal | 动物 | 동물 | 動物
+do.made.fly.0 | It flutters ahead and lets the page slide by. | 它扑着翅膀往前飞，让页面从身边滑过。 | 파닥이며 앞서 날고 페이지를 흘려보내요. | 羽ばたいて先へ飛び、ページを見送ります。
+do.made.fly.1 | It loops the loop on the spot. | 它在原地翻一个跟头。 | 그 자리에서 한 바퀴 공중제비를 돌아요. | その場で宙返りします。
+do.made.fly.2 | It lands, opens and closes its wings, then naps. | 它落下来，慢慢开合翅膀，然后打个盹。 | 내려앉아 날개를 접었다 펴고 낮잠을 자요. | 降りて羽をゆっくり開いて閉じ、ひと休みします。
+say.made.fly.drag | It beats its wings and pulls. | 它拍着翅膀使劲拉。 | 날개를 치며 당겨요. | 羽ばたきながら引っぱります。
+say.made.fly.shake | It shakes the dust off its wings. | 它抖掉翅膀上的灰。 | 날개의 먼지를 털어요. | 羽のほこりをはらいます。
+do.made.swim.0 | It swims against the page. | 它逆着页面游。 | 페이지를 거슬러 헤엄쳐요. | ページの流れにさからって泳ぎます。
+do.made.swim.1 | It leaps like it just left the water. | 它像刚跃出水面一样跳起来。 | 물 밖으로 나온 듯 뛰어올라요. | 水から飛び出すように跳ねます。
+do.made.swim.2 | It turns a slow circle, then drifts off to sleep. | 它慢慢转一圈，然后睡着。 | 천천히 한 바퀴 돌고 스르르 잠들어요. | ゆっくり一周して、うとうと眠ります。
+say.made.swim.drag | It tugs with its whole body. | 它用整个身体拽。 | 온몸으로 당겨요. | 体ぜんぶで引っぱります。
+say.made.swim.shake | It wriggles until the bubbles are gone. | 它扭来扭去，直到泡泡都没了。 | 거품이 사라질 때까지 꿈틀거려요. | 泡が消えるまで体をゆすります。
+do.made.hop.0 | It leans into the page and hangs on. | 它迎着页面，牢牢抓住。 | 페이지에 몸을 기대고 버텨요. | ページに向かってふんばります。
+do.made.hop.1 | It jumps, kicks and twists in mid-air. | 它跳起来，在空中蹬腿转身。 | 뛰어올라 공중에서 발차기를 해요. | 跳んで、空中でけってひねります。
+do.made.hop.2 | It sits up, looks both ways, then dozes. | 它坐起来左右看看，然后打瞌睡。 | 앉아서 양쪽을 살피고 졸아요. | すわって左右を見て、うとうとします。
+say.made.hop.drag | It pushes with its feet and pulls. | 它蹬着脚往后拉。 | 발로 버티며 당겨요. | 足をふんばって引きます。
+say.made.hop.shake | It bounces until it feels steady. | 它蹦来蹦去，直到站稳。 | 중심이 잡힐 때까지 통통 튀어요. | 落ち着くまではねます。
+do.made.walk.0 | It leans into the page and hangs on. | 它迎着页面，牢牢抓住。 | 페이지에 몸을 기대고 버텨요. | ページに向かってふんばります。
+do.made.walk.1 | It jumps on the spot and lands with a bump. | 它原地一跳，咚地落下。 | 제자리에서 뛰어 쿵 내려와요. | その場で跳んで、ドンと着地します。
+do.made.walk.2 | It sits, tilts its head, then curls up. | 它坐下，歪歪头，然后蜷起来。 | 앉아서 고개를 갸웃하고 몸을 말아요. | すわって首をかしげ、丸くなります。
+say.made.walk.drag | It digs in and pulls back. | 它站稳脚往后拉。 | 버티고 서서 뒤로 당겨요. | ふんばって引きかえします。
+say.made.walk.shake | It shakes itself from nose to tail. | 它从鼻子抖到尾巴。 | 코끝에서 꼬리까지 몸을 털어요. | 鼻先からしっぽまで体をふります。
+c.own | Its own colour | 原来的颜色 | 원래 색 | もとの色
+c.black | black | 黑色 | 검은색 | 黒
+c.charcoal | charcoal | 炭灰色 | 숯색 | 炭色
+c.grey | grey | 灰色 | 회색 | 灰色
+c.silver | silver | 银色 | 은색 | 銀色
+c.white | white | 白色 | 흰색 | 白
+c.cream | cream | 奶油色 | 크림색 | クリーム色
+c.beige | beige | 米色 | 베이지색 | ベージュ
+c.tan | tan | 浅棕色 | 황갈색 | 黄褐色
+c.brown | brown | 棕色 | 갈색 | 茶色
+c.chocolate | chocolate | 巧克力色 | 초콜릿색 | チョコレート色
+c.ginger | ginger | 姜黄色 | 생강색 | しょうが色
+c.orange | orange | 橙色 | 주황색 | オレンジ
+c.peach | peach | 桃色 | 복숭아색 | 桃色
+c.gold | gold | 金色 | 금색 | 金色
+c.yellow | yellow | 黄色 | 노란색 | 黄色
+c.lime | lime | 青柠色 | 라임색 | ライム色
+c.green | green | 绿色 | 초록색 | 緑
+c.mint | mint | 薄荷色 | 민트색 | ミント色
+c.olive | olive | 橄榄色 | 올리브색 | オリーブ色
+c.teal | teal | 蓝绿色 | 청록색 | 青緑
+c.turquoise | turquoise | 绿松石色 | 터키석색 | ターコイズ
+c.sky | sky blue | 天蓝色 | 하늘색 | 空色
+c.blue | blue | 蓝色 | 파란색 | 青
+c.navy | navy | 藏青色 | 남색 | 紺色
+c.lavender | lavender | 薰衣草色 | 라벤더색 | ラベンダー色
+c.purple | purple | 紫色 | 보라색 | 紫
+c.pink | pink | 粉色 | 분홍색 | ピンク
+c.rose | rose | 玫瑰色 | 장미색 | ばら色
+c.red | red | 红色 | 빨간색 | 赤
+c.maroon | maroon | 栗色 | 적갈색 | えび茶色
+m.none | As it comes | 天生这样 | 원래 성격 | そのまま
+m.calm | Calm | 安静 | 차분함 | おだやか
+m.playful | Playful | 爱玩 | 장난꾸러기 | あそび好き
+m.shy | Shy | 害羞 | 수줍음 | はずかしがり
+m.clingy | Clingy | 黏人 | 껌딱지 | あまえんぼう
+m.sleepy | Sleepy | 犯困 | 졸림 | ねむたがり
+m.grumpy | Grumpy | 爱生气 | 심술 | ふきげん
+w.none | Nothing | 不戴 | 없음 | なし
+w.scarf | scarf | 围巾 | 목도리 | マフラー
+w.bow | bow | 蝴蝶结 | 리본 | リボン
+w.hat | hat | 帽子 | 모자 | ぼうし
+w.crown | crown | 王冠 | 왕관 | かんむり
+w.glasses | glasses | 眼镜 | 안경 | メガネ
+w.flower | flower | 花 | 꽃 | 花
+w.collar | collar | 项圈 | 목걸이 | 首輪
+g.walk | Walk | 走 | 걷기 | 歩く
+g.hop | Hop | 跳 | 폴짝 | とびはねる
+g.slither | Slither | 滑行 | 스르륵 | はう
+g.float | Float | 飘 | 둥둥 | うかぶ
+d.sep | , |、 |, |、
+d.end | . |。 |. |。
+d.coat | {c} coat | {c}的毛 | 털은 {c} | 体は{c}
+d.marks | {c} markings | {c}的花纹 | 무늬는 {c} | もようは{c}
+d.size | size {n}% | 大小 {n}% | 크기 {n}% | 大きさ{n}%
+d.wear | {c} {w} | {c}的{w} | {c} {w} | {c}の{w}
+d.page | {c} page | {c}的页面 | 페이지는 {c} | ページは{c}
+ask.label | Ask for the animal you want | 说说你想要的动物 | 원하는 동물을 말해 보세요 | ほしい動物をお願いする
+ask.ph | Purple butterfly with a crown | 戴皇冠的紫色蝴蝶 | 왕관을 쓴 보라색 나비 | 王冠をかぶった紫のチョウ
+ask.go | Ask | 许愿 | 부탁하기 | お願いする
+ask.busy | Asking | 许愿中 | 부탁 중 | お願い中
+ask.plain | Remove changes | 恢复原样 | 원래대로 | もとにもどす
+ask.first | Your first ask is free. Picking, drawing and tuning always are. | 第一次许愿免费。挑选、绘画和调整一直免费。 | 첫 부탁은 무료예요. 고르기, 그리기, 다듬기는 언제나 무료예요. | はじめのお願いは無料。えらぶ、かく、ととのえるのはいつも無料です。
+ask.empty | Write what you want first, for example: a big orange dog with glasses. | 先写下你想要的，例如：戴眼镜的橙色大狗。 | 먼저 원하는 걸 써 주세요. 예: 안경 쓴 큰 주황색 강아지 | 先に書いてください。例：メガネをかけた大きなオレンジのイヌ
+ask.no | Ask only designs animals. Try a butterfly, a fox or a whale, in any colour. | 这里只设计动物。试试蝴蝶、狐狸或鲸鱼，什么颜色都行。 | 여기서는 동물만 만들어요. 나비, 여우, 고래를 원하는 색으로 부탁해 보세요. | ここでは動物だけをつくります。チョウ、キツネ、クジラなどを好きな色でどうぞ。
+ask.cannot | That animal cannot be made here yet. Nothing was changed and no try was used. | 这种动物现在还做不出来。什么都没变，也没有扣次数。 | 그 동물은 아직 만들 수 없어요. 바뀐 것도, 쓴 횟수도 없어요. | その動物はまだつくれません。何も変わらず、回数も使っていません。
+ask.part | Part of that cannot be drawn here. The rest is on. | 有一部分画不出来，其余的都加上了。 | 일부는 그릴 수 없어서 나머지만 넣었어요. | 一部はかけませんが、ほかは入れました。
+ask.left | {n} tries left. | 还剩 {n} 次。 | {n}번 남았어요. | あと{n}回。
+ask.used | Your free ask is used. | 免费的一次已用完。 | 무료 부탁을 다 썼어요. | 無料のお願いは使いました。
+steps | Studio steps | 画室步骤 | 스튜디오 단계 | スタジオの手順
+step.pick | Pick or draw | 挑选或画 | 고르거나 그리기 | えらぶ・かく
+step.tune | Tune | 调整 | 다듬기 | ととのえる
+step.try | Try | 试玩 | 놀아 보기 | ためす
+step.take | Take home | 带回家 | 데려가기 | つれて帰る
+home.door | Tune it in the studio | 去画室调整 | 스튜디오에서 다듬기 | スタジオでととのえる
+home.app | Get the desktop app | 获取桌面应用 | 데스크톱 앱 받기 | デスクトップアプリを入手
+home.picture | To turn a photo of your pet into an animal, drop it on the Studio page. | 想把宠物的照片变成动物，请把它拖到工作室页面。 | 반려동물 사진을 동물로 바꾸려면 스튜디오 페이지에 놓으세요. | ペットの写真を動物にするには、スタジオのページに落としてください。
+shelf | Choose your animal | 选择你的动物 | 동물 고르기 | 動物をえらぶ
+shelf.draw | Draw one | 画一只 | 직접 그리기 | 自分でかく
+shelf.yours | Your drawing | 你的画 | 내 그림 | あなたの絵
+shelf.call | Call it home | 叫它回家 | 집으로 부르기 | おうちによぶ
+shelf.more | Draw more | 继续画 | 더 그리기 | かきたす
+shelf.out | {it}. Out on the page. Press to call it home. | {it}。正在页面上玩。按一下叫它回家。 | {it}. 페이지에 나가 있어요. 누르면 집으로 불러요. | {it}。ページにお出かけ中。押すとおうちによびます。
+shelf.outmine | {it}. Out on the page. Press to draw more on it. | {it}。正在页面上玩。按一下继续画。 | {it}. 페이지에 나가 있어요. 누르면 더 그릴 수 있어요. | {it}。ページにお出かけ中。押すとかきたせます。
+sheet.show | Your animal, large. Press it to see it react. | 放大的动物。按一下看它的反应。 | 크게 본 내 동물. 누르면 반응해요. | 大きく見たあなたの動物。押すと反応します。
+sheet.draw | Drawing sheet. Draw with a mouse, pen or finger. | 画纸。可以用鼠标、笔或手指画。 | 그림 종이. 마우스, 펜, 손가락으로 그리세요. | 画用紙。マウス、ペン、指でかけます。
+draw.hint | Draw here | 在这里画 | 여기에 그리세요 | ここにかいてね
+draw.say | A stick dog is enough. Legs, eyes and a tail are found for you. | 火柴小狗就够了。腿、眼睛和尾巴会自动找到。 | 막대기 강아지면 충분해요. 다리, 눈, 꼬리는 알아서 찾아요. | 棒のイヌで十分。足、目、しっぽは自動で見つけます。
+draw.wake | Wake it up | 叫醒它 | 깨우기 | 起こす
+draw.undo | Undo | 撤销 | 되돌리기 | ひとつもどす
+draw.clear | Clear | 清空 | 지우기 | 全部けす
+draw.sample | Try an example | 用个例子 | 예시 쓰기 | 見本を使う
+draw.upload | Use a picture | 用一张图 | 그림 불러오기 | 絵を読みこむ
+draw.back | Back to the shelf | 回到架子 | 선반으로 | 棚にもどる
+draw.ready | Ready. Wake it up, or draw on top of it. | 准备好了。叫醒它，或继续画。 | 준비됐어요. 깨우거나 덧그려 보세요. | 準備できました。起こすか、上からかき足してください。
+draw.empty | The sheet is empty. Draw something first. | 纸上还是空的，先画点什么吧。 | 종이가 비었어요. 먼저 그려 주세요. | まだ何もありません。先に何かかいてください。
+draw.toomuch | That is too much ink for one animal. Use fewer or shorter lines. | 笔画太多了，请少画几笔。 | 선이 너무 많아요. 조금 줄여 주세요. | 線が多すぎます。少しへらしてください。
+draw.reading | Reading your picture. It stays on this device. | 正在读图。图片不会离开这台设备。 | 그림을 읽는 중이에요. 그림은 이 기기를 벗어나지 않아요. | 絵を読んでいます。絵はこの端末から出ません。
+draw.badpic | That file is not a picture this browser can open. | 浏览器打不开这个文件。 | 이 브라우저에서 열 수 없는 파일이에요. | このブラウザでは開けないファイルです。
+draw.noline | No clear lines were found. A dark line on light paper works best. | 没找到清楚的线条。浅色纸上的深色线最合适。 | 뚜렷한 선을 못 찾았어요. 밝은 종이에 진한 선이 좋아요. | はっきりした線が見つかりません。明るい紙に濃い線がいちばんです。
+draw.traced | Lines found. Undo any you do not want, then wake it up. | 线条找到了。撤掉不要的，再叫醒它。 | 선을 찾았어요. 필요 없는 선은 되돌리고 깨워 주세요. | 線が見つかりました。いらない線をもどしてから起こしてください。
+found.say | Found: {list}. | 找到了：{list}。 | 찾았어요: {list}. | 見つけたもの：{list}。
+found.legs | legs: {n} | 腿 {n} 条 | 다리 {n}개 | 足{n}本
+found.nolegs | no legs | 没有腿 | 다리 없음 | 足なし
+found.tail | a tail | 一条尾巴 | 꼬리 | しっぽ
+found.eyes | eyes: {n} | 眼睛 {n} 只 | 눈 {n}개 | 目{n}つ
+found.given | eyes added | 加上了眼睛 | 눈을 붙였어요 | 目をつけました
+fix.say | Something in the wrong place? Choose it, then tap your drawing. | 位置不对？先选一项，再点你的画。 | 위치가 틀렸나요? 고른 다음 그림을 눌러 주세요. | 場所がちがう？ えらんでから絵を押してください。
+fix.legs | Tap each leg near its foot. Tap a mark again to remove it. | 点每条腿靠近脚的地方。再点一次标记可去掉。 | 다리마다 발 가까이를 누르세요. 표시를 다시 누르면 지워져요. | 足の先を1本ずつ押してください。印をもう一度押すと消えます。
+fix.eyes | Tap one or two eyes. | 点一只或两只眼睛。 | 눈을 하나나 두 개 누르세요. | 目を1つか2つ押してください。
+fix.tail | Tap the end of the tail. | 点尾巴的末端。 | 꼬리 끝을 누르세요. | しっぽの先を押してください。
+fix.reset | Find them again | 重新自动查找 | 다시 찾기 | 自動で見つけ直す
+part.legs | Legs | 腿 | 다리 | 足
+part.eyes | Eyes | 眼睛 | 눈 | 目
+part.tail | Tail | 尾巴 | 꼬리 | しっぽ
+part.coat | Whole animal | 整只动物 | 전체 | 全身
+part.marks | Markings | 花纹 | 무늬 | もよう
+part.line_color | Outline | 轮廓 | 윤곽선 | りんかく
+part.wear_color | Worn item | 穿戴 | 입은 것 | 身につけた物
+part.page | Page | 页面 | 페이지 | ページ
+tune.colour | Colour | 颜色 | 색 | 色
+tune.mood | Personality | 性格 | 성격 | 性格
+tune.wear | Wearing | 穿戴 | 입은 것 | 身につける物
+tune.gait | How it moves | 怎么走 | 움직임 | 動き方
+s.size | Size | 大小 | 크기 | 大きさ
+s.size.lo | Small | 小 | 작게 | 小さい
+s.size.hi | Big | 大 | 크게 | 大きい
+s.outline | Outline | 轮廓 | 윤곽선 | りんかく
+s.outline.lo | None | 无 | 없음 | なし
+s.outline.hi | Thick | 粗 | 굵게 | 太い
+s.follow | How it follows | 跟随方式 | 따라오는 정도 | ついてき方
+s.follow.lo | Close | 紧跟 | 바짝 | ぴったり
+s.follow.hi | Lazy | 慢悠悠 | 느긋하게 | のんびり
+s.nerve | Nerve | 胆量 | 용기 | 度胸
+s.nerve.lo | Keeps away | 离得远 | 멀찍이 | 離れる
+s.nerve.hi | Comes close | 靠得近 | 가까이 | 近づく
+s.sound | Small sounds | 小声音 | 작은 소리 | 小さな音
+check.black | Stands out on black: {n}% | 黑底上可见：{n}% | 검은 바탕에서 보임: {n}% | 黒の上で見える：{n}%
+check.white | Stands out on white: {n}% | 白底上可见：{n}% | 흰 바탕에서 보임: {n}% | 白の上で見える：{n}%
+check.edge | Change the outline | 换轮廓颜色 | 윤곽선 바꾸기 | りんかくを変える
+check.tap | Tap the legs | 点出腿 | 다리 찍기 | 足を押す
+tick.move | Move your pointer | 移动指针 | 포인터를 움직이기 | ポインタを動かす
+tick.move.touch | Tap somewhere | 点一下别处 | 아무 데나 누르기 | どこかを押す
+tick.click | Click an empty spot | 点一下空白处 | 빈 곳을 클릭하기 | 何もない所をクリック
+tick.click.touch | Tap an empty spot | 点一下空白处 | 빈 곳을 누르기 | 何もない所を押す
+tick.scroll | Scroll the page | 滚动页面 | 페이지를 스크롤하기 | ページをスクロール
+tick.drag | Drag the paper ball | 拖动纸团 | 종이 공을 끌기 | 紙のボールをドラッグ
+tick.shake | Shake your pointer left and right | 左右快速晃动指针 | 포인터를 좌우로 흔들기 | ポインタを左右にふる
+tick.wait | Do nothing for a moment | 什么也别做，等一会儿 | 잠깐 가만히 있기 | 少しのあいだ何もしない
+try.text | It walks over your work all day, so test it on some. It should stay beside your pointer and rest where it covers no words. | 它整天在你的工作上走来走去，所以先试试看。它应该待在指针旁边，休息时不挡住文字。 | 하루 종일 작업 위를 걸을 테니 먼저 시험해 보세요. 포인터 옆에 있고, 쉴 때는 글자를 가리지 않아야 해요. | 一日中あなたの作業の上を歩くので、ここで試してください。ポインタの横にいて、休むときは文字をかくしません。
+try.link | Point at this link. It takes you to more things to try. | 把指针移到这个链接上。它会带你去更多玩法。 | 이 링크를 가리켜 보세요. 더 해 볼 것들이 있어요. | このリンクを指してみてください。ほかの遊び方に進みます。
+try.ball | A paper ball to drag | 可以拖动的纸团 | 끌 수 있는 종이 공 | ドラッグできる紙のボール
+tries | Things to try | 可以试试 | 해 볼 것들 | ためしてみること
+act.scroll | Scroll | 滚动 | 스크롤 | スクロール
+act.click | Click | 点击 | 클릭 | クリック
+act.tap | Tap | 轻点 | 누르기 | タップ
+act.rest | Do nothing | 什么也不做 | 가만히 있기 | 何もしない
+do.cat.0 | It digs its claws in and leaves scratches down the page. | 它伸出爪子，在页面上留下抓痕。 | 발톱을 박고 페이지에 긁힌 자국을 남겨요. | つめを立てて、ページにひっかき傷を残します。
+do.cat.1 | It drops low, then pounces on the exact spot. | 它压低身子，扑向那个点。 | 몸을 낮췄다가 바로 그 자리를 덮쳐요. | 身を低くして、その場所にとびかかります。
+do.cat.2 | It washes a paw, loafs, then finds a ledge to sleep on. | 它舔舔爪子，揣起手，再找个边沿睡觉。 | 앞발을 핥고 식빵을 굽다가 잘 곳을 찾아요. | 前足を洗い、箱ずわりをして、寝る場所をさがします。
+do.dog.0 | Its ears and tongue fly up in the wind. | 耳朵和舌头被风吹起来。 | 귀와 혀가 바람에 날려요. | 耳と舌が風でめくれ上がります。
+do.dog.1 | It bounces on the spot and barks without a sound. | 它原地蹦跳，无声地汪汪叫。 | 제자리에서 뛰며 소리 없이 짖어요. | その場ではねて、声を出さずにほえます。
+do.dog.2 | It sits, tilts its head, then chases its own tail. | 它坐下，歪歪头，然后追自己的尾巴。 | 앉아서 고개를 갸웃하다 제 꼬리를 쫓아요. | すわって首をかしげ、自分のしっぽを追いかけます。
+do.mouse.0 | It grabs the page and its back end swings loose. | 它抓住页面，后半身晃来晃去。 | 페이지를 붙잡고 뒷몸이 대롱거려요. | ページにつかまり、おしりがゆれます。
+do.mouse.1 | It jumps, then plays dead still. | 它跳一下，然后一动不动。 | 깜짝 뛰고는 꼼짝하지 않아요. | とび上がってから、ぴたりと止まります。
+do.mouse.2 | It sits up and nibbles a crumb, checking on you between bites. | 它坐起来啃面包屑，边吃边看你。 | 앉아서 부스러기를 갉으며 눈치를 봐요. | 立ってパンくずをかじり、合間にあなたを見ます。
+do.rabbit.0 | Its ears stream straight up, or flatten if you go back. | 耳朵直直竖起，往回滚就贴下来。 | 귀가 쭉 서고, 되돌아가면 납작해져요. | 耳がまっすぐ立ち、もどると寝ます。
+do.rabbit.1 | It leaps, kicks and twists in mid-air. | 它跳起来，在空中蹬腿转身。 | 뛰어올라 공중에서 차고 비틀어요. | とび上がり、空中でけってひねります。
+do.rabbit.2 | It drops one ear, sits up tall, then flops asleep on a ledge. | 它垂下一只耳朵，坐直，然后趴着睡着。 | 한쪽 귀를 접고 꼿꼿이 앉았다가 털썩 잠들어요. | 片耳をたらし、背をのばし、ぱたりと眠ります。
+do.duck.0 | It takes off and flaps until the page settles. | 它飞起来拍翅膀，直到页面停下。 | 날아올라 페이지가 멈출 때까지 퍼덕여요. | 飛び立ち、ページが止まるまで羽ばたきます。
+do.duck.1 | It flaps up and quacks without a sound. | 它扑腾起来，无声地嘎嘎叫。 | 퍼덕이며 소리 없이 꽥꽥거려요. | 羽ばたいて、声を出さずに鳴きます。
+do.duck.2 | It shakes its tail, combs its back, then tucks its head in. | 它抖抖尾巴，梳梳背，再把头埋起来。 | 꼬리를 털고 등을 다듬고 머리를 파묻어요. | 尾をふり、背中をととのえ、頭をしまいます。
+do.frog.0 | It lets go and sails, all four legs out. | 它松开手，四条腿张开滑翔。 | 손을 놓고 네 다리를 펴고 날아요. | 手をはなし、4本の足を広げて飛びます。
+do.frog.1 | Its tongue hits the spot you clicked. | 舌头正中你点的地方。 | 혀가 누른 자리를 정확히 맞혀요. | 舌が押した場所に当たります。
+do.frog.2 | It blows up its throat, then catches a passing fly. | 它鼓起喉咙，然后抓住一只飞虫。 | 목을 부풀렸다가 지나가는 파리를 잡아요. | のどをふくらませ、通りがかりのハエをとります。
+do.capybara.0 | It barely notices. The mandarin does. | 它几乎没感觉，橘子倒是晃了。 | 거의 신경 쓰지 않아요. 귤만 흔들려요. | ほとんど気にしません。みかんだけがゆれます。
+do.capybara.1 | It shuts its eyes. The mandarin jumps. | 它闭上眼，橘子跳起来。 | 눈을 감아요. 귤이 튀어 올라요. | 目をとじます。みかんがとびはねます。
+do.capybara.2 | It sits, chews, then dozes off on a ledge. | 它坐着嚼，然后在边沿打盹。 | 앉아서 우물거리다 꾸벅 졸아요. | すわって口を動かし、うとうとします。
+do.spider.0 | It drops a line and hangs on until you stop. | 它放下一根丝，吊着等你停下。 | 줄을 내려 멈출 때까지 매달려요. | 糸をたらし、止まるまでぶら下がります。
+do.spider.1 | It leaves a little web exactly there. | 它正好在那里结一张小网。 | 바로 그 자리에 작은 거미줄을 남겨요. | ちょうどそこに小さな巣を残します。
+do.spider.2 | It taps its feet, then spins a web to wait in. | 它敲敲脚，再织网等着。 | 발을 톡톡거리다 거미줄을 치고 기다려요. | 足をトントンして、巣を張って待ちます。
+do.yours.0 | It stretches with the page and pulls itself back together. | 它跟着页面拉长，再缩回来。 | 페이지를 따라 늘어났다 다시 돌아와요. | ページといっしょにのびて、もとにもどります。
+do.yours.1 | It squashes, springs up and shakes itself. | 它压扁，弹起来，抖一抖。 | 납작해졌다 튀어 올라 몸을 털어요. | つぶれて、はね上がり、体をふるわせます。
+do.yours.2 | It looks around, doodles something, then finds a ledge to sleep on. | 它四处看看，涂个鸦，再找地方睡觉。 | 둘러보고 낙서를 하다가 잘 곳을 찾아요. | 見回して落書きをし、寝る場所をさがします。
+say.cat.drag | It digs in and will not let go. | 它抓住就不放。 | 꽉 물고 놓지 않아요. | つめを立ててはなしません。
+say.cat.shake | It puffs up and crouches. | 它炸了毛，蹲下来。 | 털을 부풀리고 웅크려요. | 毛をふくらませて身をかがめます。
+say.dog.drag | Tug of war. | 拔河开始。 | 줄다리기예요. | つなひきです。
+say.dog.shake | It shakes itself dry from nose to tail. | 它从鼻子到尾巴甩了一遍。 | 코부터 꼬리까지 몸을 털어요. | 鼻からしっぽまでぶるぶるします。
+say.mouse.drag | It nibbles the corner. | 它啃着角。 | 모서리를 갉아요. | 角をかじります。
+say.mouse.shake | It runs in tight circles. | 它转小圈跑。 | 작은 원을 그리며 뛰어요. | 小さく走り回ります。
+say.rabbit.drag | It pushes with both front paws. | 它用两只前爪推。 | 두 앞발로 밀어요. | 両方の前足で押します。
+say.rabbit.shake | It thumps a warning. | 它跺脚警告。 | 발을 굴러 경고해요. | 足を鳴らして知らせます。
+say.duck.drag | It hauls backwards, wings out. | 它张开翅膀往后拉。 | 날개를 펴고 뒤로 당겨요. | 羽を広げて後ろへ引きます。
+say.duck.shake | It flaps until the feathers settle. | 它拍翅膀，直到羽毛理顺。 | 깃털이 가라앉을 때까지 퍼덕여요. | 羽が落ち着くまで羽ばたきます。
+say.frog.drag | It clings on with all four feet. | 它四只脚都抱上去。 | 네 발로 매달려요. | 4本の足でしがみつきます。
+say.frog.shake | It swells up to look bigger. | 它鼓起来显得更大。 | 몸을 부풀려 커 보여요. | ふくらんで大きく見せます。
+say.capybara.drag | It leans on it. | 它靠了上去。 | 거기에 기대요. | そこによりかかります。
+say.capybara.shake | It blinks. The mandarin goes flying. | 它眨眨眼，橘子飞了。 | 눈만 깜빡여요. 귤이 날아가요. | まばたきします。みかんが飛びます。
+say.spider.drag | It ties a line to it and pulls. | 它系上一根丝往回拉。 | 줄을 묶어 당겨요. | 糸を結んで引きます。
+say.spider.shake | It tucks in every leg. | 它把腿全收起来。 | 다리를 모두 접어요. | 足を全部しまいます。
+say.yours.drag | Its lines stretch toward what you hold. | 它的线条朝你拖的东西伸过去。 | 선이 잡은 것 쪽으로 늘어나요. | 線が持っている物のほうへのびます。
+say.yours.shake | It wobbles until the lines settle. | 它晃来晃去，直到线条稳住。 | 선이 자리 잡을 때까지 흔들려요. | 線が落ち着くまでゆれます。
+post.h | Send it to someone's screen | 送到别人的屏幕上 | 다른 사람 화면으로 보내기 | だれかの画面へ送る
+post.p | A link opens the same animal, alive, on any computer or phone. Their animal can walk back with a letter. | 打开链接，同一只动物就会活生生地出现在对方的电脑或手机上。对方的动物也能带着信走回来。 | 링크를 열면 같은 동물이 어느 컴퓨터나 휴대폰에서든 살아 움직여요. 친구의 동물도 편지를 들고 올 수 있어요. | リンクを開くと、同じ動物がどのパソコンやスマホでも動きます。相手の動物も手紙を持って歩いてきます。
+post.go | Make a link | 生成链接 | 링크 만들기 | リンクをつくる
+post.alt | Your animal carries a letter from one screen to another as you scroll. | 随着滚动，你的动物把信从一个屏幕送到另一个屏幕。 | 스크롤하면 동물이 한 화면에서 다른 화면으로 편지를 날라요. | スクロールすると、動物が手紙を画面から画面へ運びます。
+take.name | Name | 名字 | 이름 | 名前
+take.nameph | Give it a name | 给它起个名字 | 이름을 지어 주세요 | 名前をつける
+take.keep | Keep it | 保存 | 간직하기 | とっておく
+take.keepsay | If this browser is cleared, the file is what brings your animal back. | 如果清空了浏览器，靠这个文件就能找回动物。 | 브라우저를 비워도 이 파일로 동물을 되찾을 수 있어요. | ブラウザを消しても、このファイルがあれば動物がもどります。
+take.save | Save pet file | 保存宠物文件 | 펫 파일 저장 | ペットファイルを保存
+take.open | Open a pet file | 打开宠物文件 | 펫 파일 열기 | ペットファイルを開く
+take.saved | Saved. Open it here again any time. | 已保存。随时可以在这里打开。 | 저장했어요. 언제든 여기서 다시 열 수 있어요. | 保存しました。いつでもここで開けます。
+take.opened | {who} is here. | {who}来了。 | {who}(이/가) 왔어요. | {who}が来ました。
+take.sticker | Sticker | 贴纸 | 스티커 | ステッカー
+take.still | Still sticker | 静态贴纸 | 멈춘 스티커 | 止まったステッカー
+take.moving | Moving sticker | 动态贴纸 | 움직이는 스티커 | 動くステッカー
+take.stilled | Still sticker saved, with a clear background. | 静态贴纸已保存，背景透明。 | 배경이 투명한 스티커를 저장했어요. | 背景が透明なステッカーを保存しました。
+take.making | Drawing 24 frames | 正在画 24 帧 | 24장을 그리는 중 | 24コマをかいています
+take.moved | Moving sticker saved. Add it to your chat app with its sticker maker. | 动态贴纸已保存。用聊天软件的贴纸工具添加即可。 | 움직이는 스티커를 저장했어요. 메신저의 스티커 만들기로 추가하세요. | 動くステッカーを保存しました。チャットアプリのステッカー作成から追加してください。
+take.share | Share it | 分享 | 나누기 | 見せる
+take.letter | Letter that travels with it, if you like | 想附上的信（可不写） | 함께 보낼 편지 (선택) | いっしょに送る手紙（なくてもOK）
+take.link | Make a link | 生成链接 | 링크 만들기 | リンクをつくる
+take.linking | Making the link | 正在生成链接 | 링크를 만드는 중 | リンクをつくっています
+take.linked | Your link is ready. It keeps this version, so later changes need a new link. | 链接好了。它保留现在的样子，之后修改需要新链接。 | 링크가 준비됐어요. 지금 모습 그대로라, 바꾸면 새 링크가 필요해요. | リンクができました。今の姿のままなので、変えたら新しいリンクが必要です。
+take.yourlink | Your link | 你的链接 | 내 링크 | あなたのリンク
+take.see | Open the link | 打开链接 | 링크 열기 | リンクを開く
+take.sign | Sign your pet | 给宠物签名 | 펫에 서명하기 | ペットに署名する
+take.signsay | Signing uses your wallet and records when this animal existed. It is free from us; the network charges a small fee. | 签名会用到你的钱包，并记录这只动物出现的时间。我们不收费，网络会收一点手续费。 | 서명은 지갑을 써서 이 동물이 언제 있었는지 기록해요. 저희는 무료이고 네트워크 수수료만 조금 들어요. | 署名はウォレットを使い、この動物がいつ存在したかを記録します。私たちは無料、ネットワークの手数料が少しかかります。
+sign.start | Opening your wallet | 正在打开钱包 | 지갑을 여는 중 | ウォレットを開いています
+sign.confirm | Confirm in your wallet. | 请在钱包里确认。 | 지갑에서 확인해 주세요. | ウォレットで確認してください。
+sign.wait | Sent. Waiting for the network. | 已发送，等待网络确认。 | 보냈어요. 네트워크를 기다리는 중이에요. | 送りました。ネットワークを待っています。
+sign.done | Signed. Save the pet file to keep the proof with it. | 已签名。保存宠物文件，证明就会一起保留。 | 서명했어요. 펫 파일을 저장하면 증거도 함께 남아요. | 署名しました。ペットファイルを保存すると証明も残ります。
+wallet.this | The wallet in this browser | 这个浏览器里的钱包 | 이 브라우저의 지갑 | このブラウザのウォレット
+gate.h | {n} more tries for ${usd} | ${usd} 再许愿 {n} 次 | ${usd}에 {n}번 더 | ${usd}であと{n}回
+gate.p | Paid once in ETH from your wallet. Tries never expire, and one is used only when a new look appears. Picking, drawing and tuning stay free. | 用钱包里的 ETH 一次付清。次数永不过期，只有出现新样子才扣一次。挑选、绘画和调整一直免费。 | 지갑의 ETH로 한 번만 내요. 횟수는 사라지지 않고, 새 모습이 나올 때만 줄어요. 고르기, 그리기, 다듬기는 계속 무료예요. | ウォレットのETHで一度だけ払います。回数に期限はなく、新しい姿が出たときだけ減ります。えらぶ、かく、ととのえるは無料のままです。
+gate.connect | Connect wallet | 连接钱包 | 지갑 연결 | ウォレットをつなぐ
+gate.pay | Pay ${usd} | 支付 ${usd} | ${usd} 결제 | ${usd}を払う
+gate.bought | I already bought tries | 我已经买过了 | 이미 샀어요 | もう買いました
+gate.close | Not now | 先不用 | 나중에 | 今はしない
+gate.as | Connected as {a}. | 已连接：{a}。 | {a}(으)로 연결했어요. | {a}でつながりました。
+gate.quote | Getting today's price | 正在获取今天的价格 | 오늘 가격을 확인하는 중 | 今日の価格を調べています
+gate.confirm | Confirm {eth} ETH in your wallet. Do not change the amount. | 请在钱包里确认 {eth} ETH，不要改金额。 | 지갑에서 {eth} ETH를 확인하세요. 금액은 바꾸지 마세요. | ウォレットで{eth} ETHを確認してください。金額は変えないでください。
+gate.short | Your wallet is {eth} ETH short. Nothing was sent. | 钱包里还差 {eth} ETH。没有发送任何东西。 | 지갑에 {eth} ETH가 모자라요. 아무것도 보내지 않았어요. | {eth} ETH足りません。何も送っていません。
+gate.wait | Payment sent. Checking it on the network. | 已付款，正在网络上核对。 | 결제를 보냈어요. 네트워크에서 확인 중이에요. | 支払いを送りました。ネットワークで確認しています。
+gate.slow | The network is slow. You can close this; your tries are added once the payment is confirmed. | 网络有点慢。可以先关掉，付款确认后会自动加上次数。 | 네트워크가 느려요. 닫아도 돼요. 확인되면 횟수가 추가돼요. | ネットワークがおそいです。とじても大丈夫。確認できたら回数が増えます。
+gate.done | Done. You have {n} tries. | 完成。你有 {n} 次。 | 됐어요. {n}번 쓸 수 있어요. | 完了。あと{n}回使えます。
+gate.signfree | Sign the free message in your wallet. It sends nothing. | 请在钱包里签一条免费消息，不会发送任何东西。 | 지갑에서 무료 메시지에 서명하세요. 아무것도 보내지 않아요. | ウォレットで無料のメッセージに署名してください。何も送りません。
+gate.none | No tries are left on this wallet. | 这个钱包没有剩余次数。 | 이 지갑에는 남은 횟수가 없어요. | このウォレットに残りの回数はありません。
+gate.lost | Paid, but no tries arrived? | 付了款却没有到账？ | 냈는데 횟수가 안 왔나요? | 払ったのに回数が増えない？
+gate.code | Transaction code from your wallet | 钱包里的交易编号 | 지갑의 거래 코드 | ウォレットの取引コード
+gate.find | Find my payment | 查找付款 | 결제 찾기 | 支払いをさがす
+closed.address | Payment is switched off: the address that receives payments has not been set. You cannot be charged. | 付款已关闭：还没有设置收款地址。不会扣你的钱。 | 결제가 꺼져 있어요. 받는 주소가 아직 정해지지 않았어요. 돈은 나가지 않아요. | 支払いは止まっています。受け取り先のアドレスがまだ決まっていません。請求されることはありません。
+closed.price | Payment is switched off: no price is set. You cannot be charged. | 付款已关闭：没有设置价格。不会扣你的钱。 | 결제가 꺼져 있어요. 가격이 없어요. 돈은 나가지 않아요. | 支払いは止まっています。価格が決まっていません。請求されることはありません。
+closed.mode | Payment is switched off while the site is closed. | 网站关闭期间不能付款。 | 사이트가 닫혀 있는 동안에는 결제할 수 없어요. | サイトが閉じている間は支払えません。
+closed.ask | Payment is paused because Ask is not answering right now. | 许愿暂时没有回应，所以付款也暂停。 | 지금 부탁하기가 응답하지 않아 결제를 멈췄어요. | お願いが今は答えられないため、支払いを止めています。
+file.size | That file is too large for a pet file. | 这个文件太大，不是宠物文件。 | 펫 파일이라기엔 너무 커요. | ペットファイルとしては大きすぎます。
+file.broken | That is not a pet file, or it is damaged. | 这不是宠物文件，或者已经损坏。 | 펫 파일이 아니거나 손상됐어요. | ペットファイルではないか、こわれています。
+file.newer | This animal was made with a newer version. The file is fine. | 这只动物来自更新的版本，文件没有问题。 | 더 새로운 버전에서 만든 동물이에요. 파일은 멀쩡해요. | 新しい版でつくられた動物です。ファイルは無事です。
+file.animal | This file names an animal the studio does not know. | 文件里的动物画室不认识。 | 스튜디오가 모르는 동물이에요. | スタジオが知らない動物です。
+file.strokes | The drawing in this file cannot be read. | 读不出文件里的画。 | 파일 속 그림을 읽을 수 없어요. | ファイルの中の絵が読めません。
+gal.h | Animals on the wall | 墙上的动物 | 벽에 걸린 동물들 | 壁の動物たち
+gal.p | Made by visitors. Each one is looked at by a person before it hangs here. | 由访客创作。每一只都由人看过才会挂上来。 | 방문자가 만든 동물들이에요. 사람이 확인한 뒤에 걸려요. | 来た人がつくった動物です。人が見てから飾ります。
+gal.empty | The wall is empty. Make an animal, create its link, then ask to hang it here. | 墙上还是空的。做一只动物，生成链接，再申请挂上来。 | 아직 벽이 비었어요. 동물을 만들고 링크를 만든 뒤 걸어 달라고 해 보세요. | まだ何もありません。動物をつくり、リンクをつくってから、飾るようお願いしてください。
+gal.make | Make one | 做一只 | 만들러 가기 | つくりに行く
+visit.home | {who} is home | {who}在家 | {who}(이/가) 집에 있어요 | {who}は家にいます
+visit.say | This is where {who} lives. Move your pointer near it. | 这里是{who}的家。把指针移过去看看。 | 여기는 {who}의 집이에요. 포인터를 가까이 가져가 보세요. | ここは{who}の家です。ポインタを近づけてみてください。
+visit.yours | You made {who}. Send this page's address to anyone. | {who}是你做的。把这个网址发给谁都行。 | {who}(은/는) 직접 만든 동물이에요. 이 주소를 누구에게나 보내세요. | {who}はあなたがつくりました。このページのアドレスをだれにでも送れます。
+visit.keep | Bring it to my studio | 带回我的画室 | 내 스튜디오로 데려오기 | 自分のスタジオへ
+visit.kept | A copy follows you now. | 现在有一只跟着你了。 | 이제 똑같은 동물이 따라다녀요. | 同じ動物がついてくるようになりました。
+visit.report | Report | 举报 | 신고 | 報告する
+visit.reported | Thank you. A person will look at it. | 谢谢，会有人查看。 | 고마워요. 사람이 확인할게요. | ありがとうございます。人が確認します。
+visit.h | Send yours over | 派你的动物过去 | 내 동물 보내기 | あなたの動物を送る
+visit.your | Going: {who}. | 出发的是：{who}。 | 갈 동물: {who} | 行く動物：{who}
+visit.letter | Letter, only the maker can read it | 信，只有主人能看到 | 편지, 만든 사람만 읽을 수 있어요 | 手紙。つくった人だけが読めます
+visit.send | Send it over | 派它过去 | 보내기 | 送る
+visit.going | On its way | 正在路上 | 가는 중 | 向かっています
+visit.sent | Delivered. Your animal left its mark on this page. | 送到了。你的动物在这页留下了脚印。 | 전했어요. 동물이 이 페이지에 발자국을 남겼어요. | 届きました。あなたの動物が足あとを残しました。
+visit.marks | Who has been here | 谁来过 | 다녀간 동물들 | 来た動物
+visit.nomarks | No visitors so far. | 还没有访客。 | 아직 손님이 없어요. | まだだれも来ていません。
+visit.letters | Letters to you | 给你的信 | 받은 편지 | あなたへの手紙
+visit.noletters | No letters so far. | 还没有信。 | 아직 편지가 없어요. | まだ手紙はありません。
+visit.quiet | It came without a letter. | 它没带信。 | 편지 없이 왔어요. | 手紙なしで来ました。
+visit.hang | Ask to hang it in the gallery | 申请挂进画廊 | 갤러리에 걸어 달라고 하기 | ギャラリーに飾るようお願いする
+visit.hung | Asked. A person looks at it before it appears in the gallery. | 已申请。有人看过之后才会出现在画廊。 | 신청했어요. 사람이 확인한 뒤 갤러리에 걸려요. | お願いしました。人が見てからギャラリーに出ます。
+visit.onwall | It hangs in the gallery. | 它已挂在画廊里。 | 갤러리에 걸려 있어요. | ギャラリーに飾られています。
+visit.delete | Delete this link | 删除这个链接 | 이 링크 삭제 | このリンクを消す
+visit.sure | Press again to delete | 再按一次删除 | 한 번 더 누르면 삭제돼요 | もう一度押すと消えます
+check.h | Who signed this animal? | 这只动物是谁签的？ | 누가 이 동물에 서명했을까요? | この動物に署名したのは？
+check.p | Open a pet file. We compare it with the public record and show the wallet and the time. | 打开一个宠物文件。我们会对照公开记录，显示钱包和时间。 | 펫 파일을 열면 공개 기록과 비교해 지갑과 시간을 보여 드려요. | ペットファイルを開くと、公開の記録とくらべて、ウォレットと日時を表示します。
+check.open | Open a pet file | 打开宠物文件 | 펫 파일 열기 | ペットファイルを開く
+check.mine | Check my animal | 核对我的动物 | 내 동물 확인 | 自分の動物をたしかめる
+check.wait | Looking it up | 正在查询 | 찾아보는 중 | 調べています
+check.yes | Signed. {who} is exactly as it was at that moment. | 已签名。{who}和当时一模一样。 | 서명됐어요. {who}(은/는) 그때 모습 그대로예요. | 署名があります。{who}はその時のままです。
+check.none | This animal is not signed. | 这只动物没有签名。 | 서명되지 않은 동물이에요. | この動物に署名はありません。
+check.soon | The signature was sent and is not confirmed yet. Try again in a moment. | 签名已发送，还没确认。稍后再试。 | 서명을 보냈지만 아직 확인되지 않았어요. 잠시 후 다시 해 보세요. | 署名は送られましたが、まだ確認されていません。少し後でもう一度。
+check.wrong | The signature does not match. The file was changed, or the signature belongs to something else. | 签名对不上。文件被改过，或者签名属于别的东西。 | 서명이 맞지 않아요. 파일이 바뀌었거나 다른 것의 서명이에요. | 署名が合いません。ファイルが変えられたか、別の物の署名です。
+check.wallet | Wallet | 钱包 | 지갑 | ウォレット
+check.when | Signed | 签名时间 | 서명한 때 | 署名した日時
+check.print | Fingerprint | 指纹 | 지문 | 指紋
+check.what | What a signature proves | 签名能证明什么 | 서명이 증명하는 것 | 署名が証明すること
+check.proves | This wallet signed this exact animal, at this time. Change one line or the name and the signature no longer fits. | 这个钱包在这个时间签了这只一模一样的动物。改一笔或改名字，签名就对不上了。 | 이 지갑이 이 시간에 바로 이 동물에 서명했다는 뜻이에요. 선 하나나 이름만 바꿔도 맞지 않아요. | このウォレットが、この日時に、この動物に署名したことです。線1本や名前を変えると合わなくなります。
+check.not | It does not prove who drew it. Anyone can sign a file they were given. | 它不能证明是谁画的。拿到文件的人都可以签名。 | 누가 그렸는지는 증명하지 않아요. 파일을 받은 누구나 서명할 수 있어요. | だれがかいたかは証明しません。ファイルをもらった人ならだれでも署名できます。
+con.h | Every official address | 全部官方地址 | 모든 공식 주소 | 公式アドレスのすべて
+con.p | Anything that is not on this page is not ours. | 不在这一页上的，都不是我们的。 | 이 페이지에 없는 것은 저희 것이 아니에요. | このページにないものは、私たちのものではありません。
+con.site | This site | 本站 | 이 사이트 | このサイト
+con.sitesay | Check that your address bar shows the same. | 请核对地址栏是否一致。 | 주소창과 같은지 확인하세요. | アドレスバーと同じか、たしかめてください。
+con.sign | Pet signatures | 宠物签名 | 펫 서명 | ペットの署名
+con.signsay | A public register we did not make and cannot change. It stores a time next to a fingerprint, nothing else. | 这是公共登记处，不是我们做的，我们也改不了。它只记录指纹和时间。 | 저희가 만들지 않았고 바꿀 수도 없는 공개 등록부예요. 지문 옆에 시간만 적어요. | 私たちが作ったものではなく、変えることもできない公開の記録簿です。指紋の横に時刻だけを残します。
+con.token | Token | 代币 | 토큰 | トークン
+con.tokensay | The only token of this project. | 本项目唯一的代币。 | 이 프로젝트의 유일한 토큰이에요. | このプロジェクトのただ一つのトークンです。
+con.fee | Where payments go | 收款地址 | 결제 받는 곳 | 支払いの受け取り先
+con.feesay | The pack of tries is paid here. We never ask you to send to any other address. | 购买次数时付到这里。我们不会让你付到别的地址。 | 횟수를 살 때 이 주소로 내요. 다른 주소로 보내라고 하지 않아요. | 回数を買うときの支払い先です。ほかのアドレスへ送るようお願いすることはありません。
+con.nofee | No address is set, so payment is switched off. Do not send money to anyone in our name. | 还没有设置地址，所以付款已关闭。不要以我们的名义向任何人付款。 | 정해진 주소가 없어서 결제가 꺼져 있어요. 저희 이름으로 누구에게도 돈을 보내지 마세요. | アドレスは未設定で、支払いは止まっています。私たちの名前でだれかに送金しないでください。
+con.app | Desktop app | 桌面应用 | 데스크톱 앱 | デスクトップアプリ
+con.appsay | Our app comes only from this page, and only for Windows and Linux. Compare the checksum before opening it. Any other file is not ours. | 我们的应用只在这一页提供，只有 Windows 和 Linux 版。打开前请核对校验值。其他文件都不是我们的。 | 저희 앱은 이 페이지에서만, Windows와 Linux용으로만 제공해요. 열기 전에 체크섬을 비교하세요. 다른 파일은 저희 것이 아니에요. | 私たちのアプリはこのページだけで、Windows と Linux 用だけをお渡ししています。開く前にチェックサムをくらべてください。ほかのファイルは私たちのものではありません。
+lost.h | Nothing lives here | 这里没有动物 | 여기엔 아무도 없어요 | ここにはだれもいません
+lost.p | The link is wrong, or its maker deleted it. | 链接不对，或者主人已经删掉了。 | 링크가 틀렸거나 만든 사람이 지웠어요. | リンクがちがうか、つくった人が消しました。
+lost.go | Go to the studio | 去画室 | 스튜디오로 가기 | スタジオへ
+rest.h | The studio is asleep | 画室睡着了 | 스튜디오가 자고 있어요 | スタジオはおやすみ中
+rest.p | Your animal is still in this browser and nothing is lost. | 你的动物还在这个浏览器里，什么都没丢。 | 동물은 이 브라우저에 그대로 있어요. 사라진 건 없어요. | あなたの動物はこのブラウザにいます。何も失われていません。
+docs.h | How it works | 使用说明 | 사용 방법 | 使い方
+docs.toc | On this page | 本页内容 | 이 페이지 | このページの内容
+docs.start.h | Make an animal | 做一只动物 | 동물 만들기 | 動物をつくる
+docs.start.1 | Pick one of eight, or press Draw one and use a mouse, pen or finger. A photo or scan of a drawing works too: its lines are traced on your device. | 从八只里挑一只，或按“画一只”，用鼠标、笔或手指画。也可以用画的照片或扫描件，线条会在你的设备上描出来。 | 여덟 마리 중에서 고르거나 직접 그리기를 누르고 마우스, 펜, 손가락으로 그리세요. 그림 사진이나 스캔도 돼요. 선은 기기 안에서 따라 그려요. | 8ひきからえらぶか、「自分でかく」を押してマウス、ペン、指でかきます。絵の写真やスキャンも使えます。線は端末の中でなぞります。
+docs.start.2 | Tune changes colour, size, outline, personality and what it wears. Drawings can be tuned as well, and wrong legs, eyes or tail are corrected by tapping them. | “调整”可以改颜色、大小、轮廓、性格和穿戴。你的画也能调。腿、眼睛或尾巴找错了，点一下就能改。 | 다듬기에서 색, 크기, 윤곽선, 성격, 입을 것을 바꿔요. 그림도 다듬을 수 있고, 틀린 다리, 눈, 꼬리는 눌러서 고쳐요. | 「ととのえる」で色、大きさ、りんかく、性格、身につける物を変えます。絵も同じです。足、目、しっぽの間違いは押して直せます。
+docs.start.3 | Escape hides the animal. The same button is in the menu. | 按 Esc 可以藏起动物，菜单里也有同样的按钮。 | Esc 키로 동물을 숨겨요. 메뉴에도 같은 버튼이 있어요. | Escキーで動物をかくします。メニューにも同じボタンがあります。
+docs.start.4 | To colour one part, choose a colour in Tune and tap an ear, a leg or the tail. Undo takes back one step at a time. | 只想给一个部位上色，就在“调整”里选颜色，再点耳朵、腿或尾巴。撤销每次退回一步。 | 한 부분만 칠하려면 조정에서 색을 고르고 귀, 다리, 꼬리를 누르세요. 되돌리기는 한 번에 한 단계씩 돌아가요. | ひとつの部分だけに色をつけるには、調整で色を選び、耳や足、しっぽを押します。元に戻すと一段ずつ戻ります。
+docs.warn.h | Only here | 只在这里 | 여기에서만 | ここだけ
+docs.warn.1 | Your animal lives on this website, on links you share, and in our own app for Windows and Linux. Get the app only from the Download page here. | 你的动物住在这个网站、你分享的链接里，以及我们自己的 Windows 和 Linux 应用里。只从本站的下载页获取应用。 | 동물은 이 웹사이트와 공유한 링크, 그리고 저희 Windows와 Linux 앱에서 살아요. 앱은 여기 다운로드 페이지에서만 받으세요. | 動物はこのサイトと、あなたが送ったリンク、そして私たちの Windows と Linux のアプリの中にいます。アプリはこのサイトのダウンロードページからだけ受けとってください。
+docs.warn.2 | Do not install a cursor animal from any other site that uses our name. The page “Official addresses” lists everything that is ours. | 不要从其他用我们名字的网站安装光标动物。合约页列出了所有属于我们的东西。 | 저희 이름을 쓰는 다른 사이트에서 커서 동물을 설치하지 마세요. 컨트랙트 페이지에 저희 것이 모두 있어요. | 私たちの名前を使うほかのサイトから、カーソルの動物をインストールしないでください。私たちのものはすべてコントラクトのページにあります。
+docs.warn.3 | We never ask for a recovery phrase, a password or a payment outside the pack window. | 我们绝不会索要助记词、密码，也不会在购买窗口之外要求付款。 | 복구 문구나 비밀번호, 구매 창 밖의 결제를 요구하지 않아요. | 復元フレーズ、パスワード、購入画面以外での支払いをお願いすることはありません。
+docs.reads.h | What the page reads | 页面会读取什么 | 페이지가 읽는 것 | ページが読みとるもの
+docs.reads.1 | Pointer position, clicks, dragging and scrolling, on this page only. None of it is sent anywhere. | 只在本页读取指针位置、点击、拖动和滚动，不会发送到任何地方。 | 이 페이지 안에서만 포인터 위치, 클릭, 끌기, 스크롤을 읽어요. 어디에도 보내지 않아요. | このページの中だけで、ポインタの位置、クリック、ドラッグ、スクロールを読みます。どこにも送りません。
+docs.reads.2 | Words you type in Ask are sent to our server and an AI service, together with the look of your current animal. Do not write private things there. | 你在许愿框写的话，会和当前动物的样子一起发给我们的服务器和一个 AI 服务。不要在那里写隐私。 | 부탁하기에 쓴 글은 지금 동물의 모습과 함께 저희 서버와 AI 서비스로 보내져요. 사적인 내용은 쓰지 마세요. | お願いに書いた言葉は、今の動物の見た目といっしょに私たちのサーバーとAIサービスに送られます。個人的なことは書かないでください。
+docs.reads.3 | Animals and letters are stored on our server only when you make a link or send a visit. One cookie counts your tries, one remembers your language. | 只有当你生成链接或派出动物时，动物和信才会存到我们的服务器。一个 cookie 计次数，一个记语言。 | 링크를 만들거나 동물을 보낼 때만 동물과 편지가 서버에 저장돼요. 쿠키 하나는 횟수를, 하나는 언어를 기억해요. | リンクをつくるか動物を送ったときだけ、動物と手紙をサーバーに保存します。クッキーは回数用と言語用の2つです。
+docs.reads.4 | A photo of your pet stays on your device. The page finds the animal and measures its colours there. It leaves your device only if you press a button that says so. | 宠物照片留在你的设备上。页面就在那里找到动物、量出颜色。只有按下明确写着会发送的按钮，照片才会离开设备。 | 반려동물 사진은 기기에 남아요. 페이지가 그 자리에서 동물을 찾고 색을 재요. 보낸다고 적힌 버튼을 눌렀을 때만 기기를 떠나요. | ペットの写真はお使いの機器に残ります。ページがその場で動物を見つけ、色を測ります。送ると書かれたボタンを押したときだけ外に出ます。
+docs.file.h | The pet file | 宠物文件 | 펫 파일 | ペットファイル
+docs.file.1 | A small text file with everything about one animal: its lines, colours, tuning, name, visit marks and signature. | 一个小文本文件，包含一只动物的一切：线条、颜色、调整、名字、来访脚印和签名。 | 동물 하나의 모든 것이 담긴 작은 텍스트 파일이에요. 선, 색, 다듬은 값, 이름, 방문 발자국, 서명이 들어 있어요. | 1ぴきのすべてが入った小さなテキストファイルです。線、色、調整、名前、足あと、署名が入っています。
+docs.file.2 | It holds no letters, no payment details and nothing about your computer. | 里面没有信、没有付款信息，也没有关于你电脑的内容。 | 편지, 결제 정보, 컴퓨터 정보는 들어 있지 않아요. | 手紙、支払いの情報、パソコンの情報は入っていません。
+docs.file.3 | Open it in Take home, or drop it anywhere on the studio page. | 在“带回家”里打开，或直接拖到画室页面上。 | 데려가기에서 열거나 스튜디오 페이지에 끌어다 놓으세요. | 「つれて帰る」で開くか、スタジオのページに落としてください。
+docs.link.h | Links and visits | 链接和来访 | 링크와 방문 | リンクとおたずね
+docs.link.1 | A link keeps the animal as it was when you made it. The browser that made it can delete it and read its letters. | 链接会保留生成时的样子。生成它的浏览器可以删除链接，也能读信。 | 링크는 만들 때 모습 그대로예요. 만든 브라우저에서 지우고 편지를 읽을 수 있어요. | リンクはつくった時の姿のままです。つくったブラウザで消したり、手紙を読んだりできます。
+docs.link.2 | Visitors can send their own animal. Its name and the day are shown on the page; its letter is shown only to you. | 访客可以派自己的动物来。页面上显示它的名字和日期，信只有你能看到。 | 방문자는 자기 동물을 보낼 수 있어요. 이름과 날짜는 페이지에 보이고, 편지는 나만 볼 수 있어요. | 来た人は自分の動物を送れます。名前と日付はページに出て、手紙はあなただけに見えます。
+docs.link.3 | Every link has a Report button. Reported animals are looked at by a person and can be removed. | 每个链接都有举报按钮。被举报的动物由人查看，可能会被移除。 | 링크마다 신고 버튼이 있어요. 신고된 동물은 사람이 확인하고 지울 수 있어요. | どのリンクにも報告ボタンがあります。報告された動物は人が見て、消すことがあります。
+docs.sign.h | Signing | 签名 | 서명 | 署名
+docs.sign.1 | Signing records a fingerprint of your animal with a time, using a public register and your own wallet. You pay only the network fee. | 签名会用公共合约和你自己的钱包，记录动物的指纹和时间。你只需付网络手续费。 | 서명은 공용 컨트랙트와 내 지갑으로 동물의 지문과 시간을 기록해요. 네트워크 수수료만 내요. | 署名は、公共のコントラクトと自分のウォレットで、動物の指紋と日時を記録します。かかるのはネットワークの手数料だけです。
+docs.sign.2 | It shows which wallet signed this exact animal and when. It does not show who drew it. | 它说明哪个钱包在何时签了这只动物，不说明是谁画的。 | 어느 지갑이 언제 이 동물에 서명했는지 보여 줘요. 누가 그렸는지는 보여 주지 않아요. | どのウォレットがいつ署名したかを示します。だれがかいたかは示しません。
+docs.sign.3 | Editing or renaming a signed animal makes a new, unsigned version. Keep the file of the signed one. | 修改或改名会变成一只新的、未签名的动物。请保留已签名的文件。 | 서명한 동물을 고치거나 이름을 바꾸면 서명 없는 새 버전이 돼요. 서명한 파일은 간직하세요. | 署名した動物を直したり名前を変えたりすると、署名のない新しい版になります。署名した方のファイルをとっておいてください。
+docs.ask.h | Asking | 许愿 | 부탁하기 | お願い
+docs.ask.1 | Name any animal: a butterfly, a whale, a dragon. Add a colour, a size, a mood or something to wear. The first ask is free. | 说出任何动物：蝴蝶、鲸鱼、龙。还可以加颜色、大小、性格或穿戴。第一次免费。 | 나비, 고래, 용 등 어떤 동물이든 말해 보세요. 색, 크기, 성격, 입을 것도 더할 수 있어요. 첫 번째는 무료예요. | チョウ、クジラ、ドラゴンなど、どんな動物でも書いてください。色、大きさ、性格、身につける物も足せます。はじめの1回は無料です。
+docs.ask.2 | A try is used only when a new look appears. Failed asks, refusals and the same ask again cost nothing. | 只有出现新样子才算一次。失败、被拒绝或重复同一个愿望都不算。 | 새 모습이 나올 때만 횟수가 줄어요. 실패, 거절, 같은 부탁은 줄지 않아요. | 新しい姿が出たときだけ1回と数えます。失敗、お断り、同じお願いは数えません。
+docs.ask.3 | Ask builds the animal you name. If it cannot, it says so, changes nothing and uses no try. | 你说什么动物，就做什么动物。做不出来时会直说，不改动任何东西，也不扣次数。 | 말한 동물을 그대로 만들어요. 만들 수 없으면 알려 드리고, 아무것도 바꾸지 않고 횟수도 쓰지 않아요. | 書いた動物をそのままつくります。つくれないときはそう伝え、何も変えず、回数も使いません。
+docs.pay.h | Buying tries | 购买次数 | 횟수 사기 | 回数を買う
+docs.pay.1 | The window that opens after your free ask shows the price, or says why payment is switched off. | 免费的一次用完后会打开窗口，显示价格，或说明为什么不能付款。 | 무료 부탁 뒤에 열리는 창에서 가격이나 결제가 꺼진 이유를 보여 줘요. | 無料のお願いの後に開く画面に、価格か、支払いが止まっている理由が出ます。
+docs.pay.2 | The exact amount identifies your payment, so do not round it. Contract wallets are not supported and are refused before you pay. | 付款靠精确金额识别，请不要取整。不支持合约钱包，付款前就会提示。 | 정확한 금액으로 결제를 알아보니 반올림하지 마세요. 컨트랙트 지갑은 지원하지 않으며 결제 전에 알려 드려요. | 金額で支払いを見分けるので、丸めないでください。コントラクト型のウォレットは使えず、払う前にお知らせします。
+docs.pay.3 | Tries belong to the wallet that paid. On another browser, choose I already bought tries and sign a free message. | 次数属于付款的钱包。换浏览器时，选“我已经买过了”并签一条免费消息。 | 횟수는 결제한 지갑의 것이에요. 다른 브라우저에서는 이미 샀어요를 누르고 무료 메시지에 서명하세요. | 回数は払ったウォレットのものです。別のブラウザでは「もう買いました」を押し、無料のメッセージに署名してください。
+docs.lost.h | If something is lost | 如果丢了 | 잃어버렸다면 | なくしたとき
+docs.lost.1 | Cleared browser: open the pet file, or your share link and Bring it to my studio. | 清空了浏览器：打开宠物文件，或打开分享链接并“带回我的画室”。 | 브라우저를 비웠다면 펫 파일을 열거나 공유 링크에서 내 스튜디오로 데려오세요. | ブラウザを消したら、ペットファイルを開くか、リンクから「自分のスタジオへ」を押してください。
+docs.lost.2 | Without a file and without a link, we cannot bring an animal back. | 没有文件也没有链接，我们就无法找回动物。 | 파일도 링크도 없으면 되찾아 드릴 수 없어요. | ファイルもリンクもないと、動物をもどせません。
+docs.lost.3 | Paid but the page closed: come back in the same browser. If the tries are missing, use Paid, but no tries arrived? | 付款后页面关了：用同一个浏览器回来。如果次数没到，点“付了款却没有到账？”。 | 결제 뒤 창이 닫혔다면 같은 브라우저로 돌아오세요. 횟수가 없으면 냈는데 횟수가 안 왔나요?를 누르세요. | 払った後にページが閉じたら、同じブラウザでもどってください。回数がなければ「払ったのに回数が増えない？」を使ってください。
+err.down | That did not work. Nothing was changed. Try again. | 没有成功，什么都没变。请再试一次。 | 잘 안 됐어요. 바뀐 건 없어요. 다시 해 보세요. | うまくいきませんでした。何も変わっていません。もう一度どうぞ。
+err.ask | Ask could not answer. Nothing was changed. Try again, or pick an animal. | 许愿没有回应，什么都没变。请再试，或挑一只动物。 | 대답이 없어요. 바뀐 건 없어요. 다시 하거나 동물을 골라 보세요. | 答えがありませんでした。何も変わっていません。もう一度か、動物をえらんでください。
+err.lang | That language could not be loaded. | 这种语言没能加载。 | 그 언어를 불러오지 못했어요. | その言語を読みこめませんでした。
+err.offline | The studio cannot be reached. Everything on this page still works. | 连不上画室服务器，本页其他功能照常可用。 | 스튜디오에 연결할 수 없어요. 이 페이지의 다른 기능은 그대로 돼요. | スタジオにつながりません。このページのほかの機能は使えます。
+err.network | The network did not answer. Nothing was charged. Try again. | 网络没有回应，没有扣款。请再试一次。 | 네트워크가 응답하지 않아요. 돈은 나가지 않았어요. 다시 해 보세요. | ネットワークが答えません。請求はありません。もう一度どうぞ。
+err.rate | That is a lot in a short time. Wait a few minutes. | 操作太频繁了，等几分钟再来。 | 너무 빨라요. 몇 분 뒤에 다시 해 주세요. | 短い間に多すぎます。数分待ってください。
+err.busy | Ask is busy. Try again in a moment. | 现在人多，稍后再试。 | 지금 바빠요. 잠시 후 다시 해 주세요. | 混み合っています。少し後でもう一度。
+err.full | Ask has reached its limit for today. You can still pick or draw an animal. | 今天的许愿已满。你仍然可以挑选或绘画。 | 오늘 부탁은 다 찼어요. 고르거나 그리는 건 할 수 있어요. | 今日のお願いはいっぱいです。えらぶ、かくは使えます。
+err.bad | Write a wish of up to 160 characters. | 请写不超过 160 个字符。 | 160자 안으로 써 주세요. | 160文字までで書いてください。
+err.closed | Payment is switched off. Nothing was charged. | 付款已关闭，没有扣款。 | 결제가 꺼져 있어요. 돈은 나가지 않았어요. | 支払いは止まっています。請求はありません。
+err.wallet | The wallet did not go through with it. Nothing was charged. | 钱包没有完成操作，没有扣款。 | 지갑에서 처리되지 않았어요. 돈은 나가지 않았어요. | ウォレットで完了しませんでした。請求はありません。
+err.nowallet | No wallet was found in this browser. On a phone, open this page inside your wallet app. | 这个浏览器里没有钱包。在手机上，请用钱包应用里的浏览器打开本页。 | 이 브라우저에 지갑이 없어요. 휴대폰이라면 지갑 앱 안에서 이 페이지를 여세요. | このブラウザにウォレットがありません。スマホではウォレットアプリの中でこのページを開いてください。
+err.refused | You declined in the wallet. Nothing was charged. | 你在钱包里拒绝了，没有扣款。 | 지갑에서 거절했어요. 돈은 나가지 않았어요. | ウォレットで取り消しました。請求はありません。
+err.pending | Your wallet is already waiting for an answer. Open it first. | 钱包里还有待处理的请求，请先打开它。 | 지갑이 이미 답을 기다리고 있어요. 먼저 열어 주세요. | ウォレットが返事を待っています。先に開いてください。
+err.chain | The wallet is on another network. Switch and try again. | 钱包在另一个网络上，切换后再试。 | 지갑이 다른 네트워크에 있어요. 바꾼 뒤 다시 해 보세요. | ウォレットが別のネットワークです。切りかえてもう一度。
+err.contract | This is a contract wallet, which this payment cannot recognise. Use an ordinary wallet. Nothing was charged. | 这是合约钱包，无法识别付款。请用普通钱包，没有扣款。 | 컨트랙트 지갑은 알아볼 수 없어요. 일반 지갑을 써 주세요. 돈은 나가지 않았어요. | コントラクト型のウォレットは確認できません。ふつうのウォレットを使ってください。請求はありません。
+err.tx | That code does not match a finished transaction. | 这个编号对不上已完成的交易。 | 완료된 거래와 맞지 않는 코드예요. | 完了した取引と合わないコードです。
+err.quote | No open purchase matches this payment. | 没有与这笔付款对应的购买。 | 이 결제와 맞는 구매가 없어요. | この支払いに合う購入がありません。
+err.used | This payment has already been counted. | 这笔付款已经算过了。 | 이미 반영된 결제예요. | この支払いはもう数えられています。
+err.failed | The transaction failed on the network. No tries were added. | 交易在网络上失败了，没有增加次数。 | 네트워크에서 거래가 실패했어요. 횟수는 늘지 않았어요. | 取引がネットワークで失敗しました。回数は増えていません。
+err.from | This payment came from another wallet. | 这笔付款来自另一个钱包。 | 다른 지갑에서 온 결제예요. | 別のウォレットからの支払いです。
+err.to | This payment went to another address. | 这笔付款付到了别的地址。 | 다른 주소로 보낸 결제예요. | 別のアドレスへの支払いです。
+err.amount | The amount was changed. Use Paid, but no tries arrived? below. | 金额被改过。请用下面的“付了款却没有到账？”。 | 금액이 바뀌었어요. 아래 냈는데 횟수가 안 왔나요?를 쓰세요. | 金額が変わっています。下の「払ったのに回数が増えない？」を使ってください。
+err.short | The amount is too small for a pack. Contact us with the transaction code. | 金额不够。请带着交易编号联系我们。 | 금액이 모자라요. 거래 코드와 함께 연락해 주세요. | 金額が足りません。取引コードをそえてご連絡ください。
+err.expired | That took too long. Start again. | 超时了，请重新开始。 | 시간이 지났어요. 다시 시작해 주세요. | 時間切れです。はじめからどうぞ。
+err.signature | The signature does not belong to this wallet. | 签名不属于这个钱包。 | 이 지갑의 서명이 아니에요. | このウォレットの署名ではありません。
+err.slow | The network has not confirmed it yet. Check again in a few minutes. | 网络还没确认，过几分钟再看。 | 아직 확인되지 않았어요. 몇 분 뒤에 다시 보세요. | まだ確認されていません。数分後にもう一度。
+err.gone | This animal is no longer here. | 这只动物已经不在了。 | 이 동물은 이제 없어요. | この動物はもういません。
+err.self | An animal cannot visit itself. Choose another one in the studio first. | 动物不能拜访自己。先在画室换一只。 | 자기 자신을 방문할 수는 없어요. 스튜디오에서 다른 동물을 골라 주세요. | 自分自身はたずねられません。先にスタジオで別の動物をえらんでください。
+err.key | Only the browser that made this link can do that. | 只有生成链接的浏览器才能这样做。 | 링크를 만든 브라우저에서만 할 수 있어요. | リンクをつくったブラウザだけができます。
+err.size | That is too large to send. | 太大了，发不出去。 | 너무 커서 보낼 수 없어요. | 大きすぎて送れません。
+
+# the desktop app
+app.h | Let it out of the browser | 让它走出浏览器 | 브라우저 밖으로 내보내기 | ブラウザの外へ出そう
+app.p | The desktop app puts the same animal beside your pointer, over every program you use. It is free and works offline. | 桌面应用让同一只动物待在你的指针旁边，在你用的每个程序上走动。免费，离线也能用。 | 데스크톱 앱을 쓰면 같은 동물이 모든 프로그램 위에서 포인터 옆에 있어요. 무료이고 인터넷 없이도 돼요. | デスクトップアプリなら、同じ動物がどのソフトの上でもポインターのそばにいます。無料で、オフラインでも動きます。
+app.alt | Your animal walks out of a browser window onto the desktop. | 你的动物从浏览器窗口走到桌面上。 | 동물이 브라우저 창에서 바탕 화면으로 걸어 나와요. | 動物がブラウザの窓からデスクトップへ歩いて出ます。
+app.win | Download for Windows | 下载 Windows 版 | Windows용 다운로드 | Windows 版をダウンロード
+app.win.say | An installer for your own account. No administrator needed. Tried on Windows 10, not yet on Windows 11. | 只为你的账户安装，不需要管理员。在 Windows 10 上试过，还没在 Windows 11 上试过。 | 내 계정에만 설치되고 관리자 권한이 필요 없어요. Windows 10에서 시험했고 Windows 11에서는 아직 못 해 봤어요. | 自分のアカウントだけに入り、管理者の許可はいりません。Windows 10 で確認ずみ、Windows 11 ではまだ試していません。
+app.zip | Or a version without an installer | 或使用免安装版 | 설치 없이 쓰는 버전 | インストールしない版はこちら
+app.deb | Download for Linux | 下载 Linux 版 | Linux용 다운로드 | Linux 版をダウンロード
+app.deb.say | A .deb package for Ubuntu 22.04, Debian 12 or newer, on an X11 desktop. Tried on a test machine, not yet on a real computer. | .deb 安装包，适用于 Ubuntu 22.04、Debian 12 或更新版本，需要 X11 桌面。在测试机上试过，还没在真实电脑上试过。 | Ubuntu 22.04, Debian 12 이상의 X11 데스크톱용 .deb 패키지예요. 시험용 가상 기기에서 시험했고 실제 컴퓨터에서는 아직 못 해 봤어요. | Ubuntu 22.04、Debian 12 以降の X11 デスクトップ用 .deb です。テスト用の環境で確認ずみ、実際のパソコンではまだ試していません。
+app.mac | There is no Mac file. | 没有 Mac 版文件。 | Mac용 파일은 없어요. | Mac 用のファイルはありません。
+app.mac.say | We have not built one, so there is no button here. On a Mac your animal lives on this website. | 我们还没有做出来，所以这里没有按钮。在 Mac 上，你的动物住在这个网站里。 | 아직 만들지 않아서 버튼도 없어요. Mac에서는 동물이 이 웹사이트에서 살아요. | まだつくっていないので、ボタンもありません。Mac では、動物はこのサイトの中にいます。
+app.gone | This file is not on our server right now, so there is no button. | 这个文件现在不在我们的服务器上，所以没有按钮。 | 지금은 이 파일이 서버에 없어서 버튼이 없어요. | このファイルは今サーバーにないので、ボタンはありません。
+app.phone | You are on a phone, and the app needs a computer. Copy this address and open it there. | 你正在用手机，而这个应用需要电脑。复制这个地址，在电脑上打开。 | 지금 휴대폰이네요. 앱은 컴퓨터가 필요해요. 주소를 복사해서 컴퓨터에서 열어 주세요. | スマホで見ていますね。アプリにはパソコンが必要です。このアドレスをコピーして、パソコンで開いてください。
+app.copy | Copy the address | 复制地址 | 주소 복사 | アドレスをコピー
+app.more | Checksums and the warning you will see | 校验值，以及你会看到的警告 | 체크섬과 보게 될 경고 | チェックサムと、表示される警告について
+app.studio | On your desktop | 放到桌面上 | 바탕 화면에 두기 | デスクトップに置く
+app.check.h | Check the file first | 先核对文件 | 먼저 파일 확인하기 | まずファイルをたしかめる
+app.check.1 | The app is not signed, because we have not paid for a certificate. So check it yourself: the checksum of your download must match the one here, every letter and digit. | 这个应用没有签名，因为我们没有购买证书。所以请自己核对：下载文件的校验值必须和这里的完全一致。 | 인증서를 사지 않아서 앱에 서명이 없어요. 그러니 직접 확인해 주세요. 받은 파일의 체크섬이 여기 것과 한 글자도 빠짐없이 같아야 해요. | 証明書を買っていないため、アプリに署名はありません。ご自分でたしかめてください。ダウンロードしたファイルのチェックサムが、ここの値と一字一句同じなら大丈夫です。
+app.check.win | On Windows, open PowerShell in the download folder and run: | 在 Windows 上，在下载文件夹里打开 PowerShell，运行： | Windows에서는 다운로드 폴더에서 PowerShell을 열고 실행하세요. | Windows では、ダウンロードしたフォルダーで PowerShell を開いて実行します。
+app.check.deb | On Linux, open a terminal in the download folder and run: | 在 Linux 上，在下载文件夹里打开终端，运行： | Linux에서는 다운로드 폴더에서 터미널을 열고 실행하세요. | Linux では、ダウンロードしたフォルダーで端末を開いて実行します。
+app.check.no | If it does not match, delete the file and do not open it. | 如果不一致，请删除文件，不要打开。 | 다르면 파일을 지우고 열지 마세요. | 一致しなければ、開かずに削除してください。
+app.warn.h | Windows will warn you | Windows 会发出警告 | Windows가 경고해요 | Windows の警告が出ます
+app.warn.1 | Because the app is not signed, a blue box appears that says "Windows protected your PC". Go on only if the checksum matched. | 因为应用没有签名，会出现一个蓝色窗口，写着“Windows 已保护你的电脑”。只有校验值一致时才继续。 | 앱에 서명이 없어서 "Windows의 PC 보호"라는 파란 창이 떠요. 체크섬이 같았을 때만 계속하세요. | アプリに署名がないため、「Windows によって PC が保護されました」という青い画面が出ます。チェックサムが一致したときだけ進んでください。
+app.warn.2 | Press "More info". | 点击“更多信息”。 | "추가 정보"를 누르세요. | 「詳細情報」を押します。
+app.warn.3 | See that the name shown is the file you checked. | 看看显示的名字是不是你核对过的文件。 | 표시된 이름이 확인한 파일과 같은지 보세요. | 表示された名前が、たしかめたファイルと同じか見ます。
+app.warn.4 | Press "Run anyway". | 点击“仍要运行”。 | "실행"을 누르세요. | 「実行」を押します。
+app.warn.5 | Your browser may also ask whether to keep the file. | 浏览器也可能会问你是否保留这个文件。 | 브라우저가 파일을 보관할지 물을 수도 있어요. | ブラウザがファイルを残すかどうか聞くこともあります。
+app.deb.h | On Linux | 在 Linux 上 | Linux에서는 | Linux では
+app.deb.1 | Install it from the download folder. The dot and the slash matter. | 在下载文件夹里安装。点和斜杠不能省略。 | 다운로드 폴더에서 설치하세요. 점과 빗금도 꼭 써야 해요. | ダウンロードしたフォルダーで入れます。点と斜線も必要です。
+app.deb.2 | On the sign-in screen, choose the session with Xorg or X11 in its name. Under Wayland an app cannot see where the pointer is, so the animal cannot follow it. | 在登录界面选择名字里带 Xorg 或 X11 的会话。在 Wayland 下，应用看不到指针位置，动物就没法跟随。 | 로그인 화면에서 이름에 Xorg나 X11이 있는 세션을 고르세요. Wayland에서는 앱이 포인터 위치를 볼 수 없어서 동물이 따라가지 못해요. | サインイン画面で、名前に Xorg か X11 が入ったセッションを選びます。Wayland ではアプリからポインターの場所が見えないため、動物はついていけません。
+app.deb.3 | To remove it: | 卸载： | 지우려면: | 消すとき：
+app.reads.h | What the app reads | 应用会读取什么 | 앱이 읽는 것 | アプリが読みとるもの
+app.reads.1 | Where your pointer is and whether its left button is down, only to move the animal. It also checks whether an app fills the screen and how long ago you last typed or moved. For its reactions it reads four numbers: the volume, how loud the speakers are, how busy the processor is, and the battery. You can switch that off. It never records sound, never reads what you type, and never looks at your screen. | 光标在哪里、左键是否按下，只用来移动动物。它还会查看是否有应用占满屏幕，以及你上次打字或移动是多久以前。为了作出反应，它读四个数字：音量、扬声器有多响、处理器有多忙、电池电量。你可以关掉。它从不录音，不读你输入的内容，也不看你的屏幕。 | 커서 위치와 왼쪽 버튼이 눌렸는지만 봐요. 동물을 움직이는 데만 써요. 앱이 화면을 가득 채웠는지, 마지막으로 입력하거나 움직인 지 얼마나 됐는지도 확인해요. 반응을 위해 숫자 네 개를 읽어요: 음량, 스피커가 얼마나 큰지, 프로세서가 얼마나 바쁜지, 배터리. 끌 수 있어요. 소리를 녹음하지 않고, 입력한 내용을 읽지 않고, 화면을 보지 않아요. | カーソルの位置と左ボタンが押されているかだけを、動物を動かすために見ます。アプリが画面いっぱいかどうか、最後に入力や移動をしてからの時間も調べます。反応のために読む数字は四つ、音量、スピーカーの大きさ、プロセッサーの忙しさ、電池です。オフにできます。録音はせず、入力した内容は読まず、画面も見ません。
+app.reads.2 | Your saved animals stay behind on purpose, in %APPDATA%\app.smudgel.desktop. To remove them too, press "Delete everything" in the app's settings first. | 保存的动物会特意留下，在 %APPDATA%\app.smudgel.desktop。如果也要删除，请先在应用设置里按“全部删除”。 | 저장한 동물은 일부러 남겨 둬요. 위치는 %APPDATA%\app.smudgel.desktop이에요. 함께 지우려면 먼저 앱 설정에서 '모두 삭제'를 누르세요. | 保存した動物はわざと残します。場所は %APPDATA%\app.smudgel.desktop です。それも消すなら、先にアプリの設定で「すべて削除」を押してください。
+app.reads.3 | On our Windows 10 computer with 12 processor threads it used about 9 MB of memory, and about 145 MB while its settings window was open. The processor was 1.3% busy while the animal walked and 0.1% while it slept. | 在我们的 Windows 10 电脑（12 线程）上，它占用约 9 MB 内存，打开设置窗口时约 145 MB。动物走动时处理器占用 1.3%，睡着时 0.1%。 | 저희 Windows 10 컴퓨터(12스레드)에서 메모리를 약 9MB 썼고, 설정 창을 열었을 때는 약 145MB였어요. 프로세서는 동물이 걸을 때 1.3%, 잘 때 0.1%였어요. | 手元の Windows 10 パソコン（12 スレッド）では、メモリは約 9 MB、設定の画面を開いている間は約 145 MB でした。プロセッサの使用率は、歩いているとき 1.3%、寝ているとき 0.1% です。
+# Single parts, undo, ready-made looks
+part.body | Body | 身体 | 몸통 | 胴体
+part.head | Head | 头 | 머리 | 頭
+part.ears | Ears | 耳朵 | 귀 | 耳
+part.wings | Wings | 翅膀 | 날개 | 羽
+part.fins | Fins | 鳍 | 지느러미 | ひれ
+part.top | Top of the head | 头顶 | 머리 위 | 頭の上
+part.beak | Beak | 嘴 | 부리 | くちばし
+part.shell | Shell | 壳 | 등딱지 | こうら
+tune.part | Part to colour | 要上色的部分 | 색칠할 부분 | 色をぬる場所
+tune.ready | Ready-made looks | 现成的造型 | 준비된 스타일 | できあいの見た目
+tune.shape | Shape and wear | 外形和穿戴 | 모양과 옷차림 | 形と身につける物
+tune.nature | Behaviour | 行为 | 행동 | ふるまい
+tune.rare | Distance, nerve and sounds | 距离、胆量和声音 | 거리, 용기, 소리 | きょり・度胸・音
+brush.first | Pick a colour, then tap a part of the animal: an ear, the tail, a leg. | 先选颜色，再点动物身上的一处：耳朵、尾巴或腿。 | 색을 고르고 동물의 한 부분을 누르세요. 귀, 꼬리, 다리 어디든요. | 色をえらんで、動物の好きなところを押してください。耳、しっぽ、足など。
+brush.part | {p}: now pick a colour. | {p}：现在选个颜色。 | {p}: 이제 색을 고르세요. | {p}：次は色をえらんでください。
+brush.did | {p}: {c}. Tap another part to use the same colour. | {p}：{c}。点别的地方，用同一种颜色。 | {p}: {c}. 다른 부분을 누르면 같은 색을 칠해요. | {p}：{c}。ほかの場所を押すと同じ色になります。
+brush.miss | That is paper. Tap the animal itself. | 那是纸。请点动物本身。 | 거기는 종이예요. 동물을 눌러 주세요. | そこは紙です。動物を押してください。
+undo.one | Undo | 撤销 | 되돌리기 | もどす
+undo.n | Undo ({n}) | 撤销（{n}） | 되돌리기 ({n}) | もどす（{n}）
+undo.done | Taken back. | 已撤销。 | 되돌렸어요. | もどしました。
+ready.did | {l}. Change any part, or undo it. | {l}。可以再改任何一处，也可以撤销。 | {l}. 어느 부분이든 바꾸거나 되돌릴 수 있어요. | {l}。どこでも変えられるし、もどせます。
+ready.socks | White socks | 白袜子 | 흰 양말 | 白いくつした
+ready.points | Dark points | 深色耳尾 | 짙은 포인트 | 濃いポイント
+ready.calico | Calico | 三花 | 삼색이 | みけ
+ready.toast | Toast | 吐司 | 토스트 | トースト
+ready.berry | Berry | 莓果 | 베리 | ベリー
+ready.sea | Deep sea | 深海 | 깊은 바다 | 深い海
+ready.night | Midnight | 午夜 | 한밤 | 真夜中
+ready.sweets | Sweet shop | 糖果店 | 사탕 가게 | おかし屋
+d.part | {p} {c} | {p}{c} | {p} {c} | {p}{c}
+# A photo of your pet
+snap.go | Use a photo | 用一张照片 | 사진 쓰기 | 写真を使う
+snap.say | A pet, a toy dinosaur, your car. It stays on this device: we find the subject and measure its colours here in the page. Nothing is uploaded. | 宠物、玩具恐龙、你的车都行。照片不会离开这台设备，主角和颜色都在这个页面里识别，什么都不上传。 | 반려동물, 장난감 공룡, 자동차 모두 좋아요. 사진은 이 기기에만 있고, 이 페이지 안에서 찾고 색을 재요. 아무것도 올리지 않아요. | ペット、恐竜のおもちゃ、車でもOK。写真はこの端末から出ません。見つけるのも色をはかるのもこのページの中。何も送りません。
+snap.alt | Your photo. Tap it to take a colour. | 你的照片。点一下就能取色。 | 내 사진. 누르면 색을 가져와요. | あなたの写真。押すと色が取れます。
+snap.dip | Tap the photo to take a colour, then tap the animal. | 点照片取色，再点动物。 | 사진을 눌러 색을 가져온 뒤 동물을 누르세요. | 写真を押して色を取り、動物を押してください。
+snap.wait | Looking at the photo. The first time, the page fetches a 6.5 MB finder. | 正在看照片。第一次会下载 6.5 MB 的识别工具。 | 사진을 보고 있어요. 처음에는 6.5MB짜리 도구를 받아요. | 写真を見ています。初回だけ6.5MBの道具を読みこみます。
+snap.found | Found: {it}. Main colour: {c}. A guess from one photo, so correct anything below. | 找到了：{it}。主要颜色：{c}。这是凭一张照片猜的，下面都可以改。 | 찾았어요: {it}. 주된 색: {c}. 사진 한 장으로 짐작한 거라 아래에서 고칠 수 있어요. | 見つけました：{it}。おもな色：{c}。写真1枚からの推測なので、下で直せます。
+snap.none | Nothing stands out clearly enough. Say what it is, then tap its colours in the photo. | 没有足够清楚的主角。告诉我们它是什么，再在照片上点它的颜色。 | 또렷하게 보이는 게 없어요. 무엇인지 알려 주고 사진에서 색을 눌러 주세요. | はっきり見えるものがありません。何かを教えて、写真の色を押してください。
+snap.broke | The finder does not run in this browser. Choose the animal, then tap its colours in the photo. | 识别工具在这个浏览器里用不了。请选择动物，再在照片上点它的颜色。 | 이 브라우저에서는 찾기 도구가 안 돼요. 동물을 고르고 사진에서 색을 눌러 주세요. | このブラウザでは道具が動きません。動物をえらび、写真の色を押してください。
+snap.dipped | {c}, from your photo. Now tap a part of the animal. | 照片里的{c}。现在点动物的一处。 | 사진에서 가져온 색: {c}. 이제 동물의 한 부분을 누르세요. | 写真から取った色：{c}。動物の好きなところを押してください。
+snap.kind | Animal | 动物 | 동물 | 動物
+snap.skin | Coat | 毛色花纹 | 털 무늬 | 毛のもよう
+snap.tune | Tune it | 继续调整 | 더 다듬기 | ととのえる
+snap.own | Use its own outline | 用它自己的轮廓 | 사진 속 윤곽 쓰기 | 写真の輪郭を使う
+snap.noedge | The edge in this photo is not clear enough. | 这张照片里的边缘不够清楚。 | 이 사진은 윤곽이 뚜렷하지 않아요. | この写真は輪郭がはっきりしません。
+skin.plain | Plain | 纯色 | 단색 | 無地
+skin.stripes | Stripes | 条纹 | 줄무늬 | しま
+skin.spots | Spots | 斑点 | 점무늬 | ぶち
+skin.patches | Patches | 花斑 | 얼룩 | まだら
+skin.belly | Light belly | 浅色肚皮 | 밝은 배 | 明るいおなか
+skin.mask | Face mask | 脸部花纹 | 얼굴 무늬 | 顔のもよう
+# From the website to the desktop, what the app does, costs and leaves behind
+app.reads.4 | It opens no connection to the internet: no account, no update check, no usage counts. | 它不会连接互联网：没有账号、不检查更新、不统计使用情况。 | 인터넷에 연결하지 않아요. 계정도, 업데이트 확인도, 사용 통계도 없어요. | インターネットにはつなぎません。アカウントも、更新の確認も、利用の集計もありません。
+app.way.h | From this page to your desktop | 从这个网页到你的桌面 | 이 페이지에서 바탕 화면으로 | このページからデスクトップへ
+app.way.1 | Save your animal as a file. | 把你的动物保存成文件。 | 동물을 파일로 저장하세요. | 動物をファイルに保存します。
+app.way.2 | Download the app and install it. | 下载应用并安装。 | 앱을 내려받아 설치하세요. | アプリをダウンロードして入れます。
+app.way.3 | Double-click the file. Your animal walks onto the desktop. You can also drag the file onto the app's window. | 双击这个文件，你的动物就会走上桌面。也可以把文件拖到应用窗口里。 | 파일을 두 번 클릭하면 동물이 바탕 화면으로 걸어 나와요. 파일을 앱 창으로 끌어다 놓아도 돼요. | ファイルをダブルクリックすると、動物がデスクトップに歩いて出てきます。ファイルをアプリの窓に入れてもかまいません。
+app.way.saved | Saved as {file}. Look in your downloads folder. | 已保存为 {file}，在你的下载文件夹里。 | {file}(으)로 저장했어요. 다운로드 폴더를 보세요. | {file} として保存しました。ダウンロードのフォルダーにあります。
+app.way.get | Get the app | 获取应用 | 앱 받기 | アプリを入手
+app.does.h | What it does there | 它在桌面上做什么 | 바탕 화면에서 하는 일 | デスクトップですること
+app.does.1 | It walks beside your pointer, reacts when you click or drag, and falls asleep on the edge of the taskbar. | 它走在指针旁边，你点击或拖动时会有反应，最后在任务栏边上睡着。 | 포인터 옆을 걷고, 클릭하거나 끌면 반응하고, 작업 표시줄 가장자리에서 잠들어요. | ポインターの横を歩き、クリックやドラッグに反応し、タスクバーの端で眠ります。
+app.does.2 | Throw it a paper ball, let out a firefly, dangle a thread or put an inkpot where it can push it off. All four are in the menu by the clock. | 扔个纸团，放只萤火虫，晃一根线头，或者摆个墨水瓶让它推下去。四样都在时钟旁的菜单里。 | 종이 공을 던지고, 반딧불이를 풀고, 실을 흔들고, 밀어 떨어뜨릴 잉크병을 놓아 보세요. 넷 다 시계 옆 메뉴에 있어요. | 紙のボールを投げる、ホタルを放す、糸をゆらす、落とせる場所にインクつぼを置く。四つとも時計のそばのメニューにあります。
+app.does.3 | It dances when something plays, swells with the volume, sweats when the processor is busy and sips ink when the battery charges. | 有声音播放时它跳舞，音量变大它鼓起来，处理器忙时它出汗，充电时它喝墨水。 | 무언가 재생되면 춤추고, 음량에 따라 부풀고, 프로세서가 바쁘면 땀 흘리고, 충전할 때 잉크를 마셔요. | 何か流れると踊り、音量に合わせてふくらみ、プロセッサーが忙しいと汗をかき、充電中はインクを飲みます。
+app.cost.h | What it costs | 要花多少钱 | 비용 | 料金
+app.cost.1 | The app is free: every ready animal, every animal you bring, both toys. No trial that ends, no account, no locked button. | 应用是免费的：所有预设动物、你带来的每只动物和两件玩具。没有会到期的试用，没有账号，没有上锁的按钮。 | 앱은 무료예요. 기본 동물, 가져온 동물, 장난감 두 개 모두요. 끝나는 체험판도, 계정도, 잠긴 버튼도 없어요. | アプリは無料です。そろっている動物も、連れてきた動物も、おもちゃ二つも使えます。期限つきのお試しも、アカウントも、押せないボタンもありません。
+app.cost.2 | On this website, your first Ask is free and more of them cost money. You see the price before you pay. | 在这个网站上，第一次提问免费，之后的要付费。付款前你会看到价格。 | 이 웹사이트에서는 첫 요청이 무료이고 그다음부터는 돈이 들어요. 내기 전에 가격이 보여요. | このサイトでは、最初のおねがいは無料で、そのあとは有料です。払う前に値段が見えます。
+app.off.h | Taking it off again | 把它移除 | 다시 지우기 | アプリを消すには
+app.off.1 | Right-click the animal's icon by the clock and choose Quit. | 右键点击时钟旁的动物图标，选择“退出”。 | 시계 옆 동물 아이콘을 오른쪽 클릭하고 '종료'를 고르세요. | 時計のそばの動物アイコンを右クリックして「終了」を選びます。
+app.off.2 | Open Windows Settings, then Apps, find Smudgel and press Uninstall. | 打开 Windows 设置，进入“应用”，找到 Smudgel，按“卸载”。 | Windows 설정에서 앱을 열고 Smudgel을 찾아 제거를 누르세요. | Windows の設定で「アプリ」を開き、Smudgel を見つけて「アンインストール」を押します。
+app.off.3 | That removes the program and its start-up entry. If you used the version without an installer, delete its folder instead. | 这样会删除程序和开机启动项。如果用的是免安装版本，直接删除它的文件夹。 | 프로그램과 시작 항목이 지워져요. 설치 없는 버전을 썼다면 폴더를 지우세요. | プログラムと自動起動の設定が消えます。インストーラーなしの版なら、フォルダーを消してください。
+visit.file | Save it for the desktop app | 保存到桌面应用用 | 데스크톱 앱용으로 저장 | デスクトップアプリ用に保存
+visit.filed | Saved as {file}. | 已保存为 {file}。 | {file}(으)로 저장했어요. | {file} として保存しました。
+visit.app | How to open it on your desktop | 如何在桌面上打开它 | 바탕 화면에서 여는 방법 | デスクトップでの開き方
+
+# playground
+title.playground | Playground | 游乐场 | 놀이터 | 遊び場
+nav.playground | Playground | 游乐场 | 놀이터 | 遊び場
+home.play | Go and play | 去玩一玩 | 놀러 가기 | 遊びに行く
+a.cockroach | cockroach | 蟑螂 | 바퀴벌레 | ゴキブリ
+a.mantis | praying mantis | 螳螂 | 사마귀 | カマキリ
+yard.h | Out to play | 出来玩 | 놀러 나왔어요 | 遊びの時間
+yard.p | Pick a toy, call some friends over, and throw things. Any animal here can be picked up. | 挑个玩具，叫几个朋友来，随便扔。这里的动物都能拎起来。 | 장난감을 고르고 친구를 부르고 마음껏 던져 보세요. 여기 동물은 모두 들어 올릴 수 있어요. | おもちゃを選んで友だちを呼んで、投げて遊ぼう。ここの動物はみんな持ち上げられます。
+yard.toys | Toys | 玩具 | 장난감 | おもちゃ
+yard.guest | Call a friend by name | 叫朋友的名字 | 친구 이름을 불러 보세요 | 友だちを名前で呼ぶ
+yard.guestph | octopus, goat, dinosaur | 章鱼、山羊、恐龙 | 문어, 염소, 공룡 | タコ、ヤギ、恐竜
+yard.bring | Call | 叫来 | 부르기 | 呼ぶ
+yard.any | Surprise me | 随便来一只 | 아무나 | だれでも
+yard.home | Send friends home | 让朋友回家 | 친구 보내기 | 友だちを帰す
+yard.came | Here comes the {animal}. | {animal}来了。 | {animal} 등장! | {animal}が来ました。
+yard.gone | Everyone went home. | 大家都回家了。 | 모두 집에 갔어요. | みんな帰りました。
+yard.none | No {what} in this yard yet. Ask on the front page can draw one. | 这里还没有{what}。首页的提问框可以画一只。 | 아직 여기엔 {what} 없어요. 첫 화면에서 말하면 그려 드려요. | {what}はまだいません。トップページで頼むとかけます。
+yard.calm | Your system asks for less motion, so the animals sit still here. | 你的系统设置了减少动态效果，所以动物们在这里安静坐着。 | 시스템에서 움직임 줄이기를 켜 두어서 동물들이 가만히 앉아 있어요. | 動きを減らす設定なので、動物たちはじっとすわっています。
+toy.ball | Paper ball | 纸团 | 종이공 | 紙のボール
+toy.firefly | Firefly | 萤火虫 | 반딧불이 | ホタル
+toy.thread | Thread | 毛线 | 실 | 糸
+toy.pot | Inkpot | 墨水瓶 | 잉크병 | インクつぼ
+toy.none | Nothing | 不玩 | 없음 | なし
+toy.ball.say | Grab the ball and throw it. | 抓起纸团扔出去。 | 공을 잡아 던져 보세요. | ボールをつかんで投げて。
+toy.ball.tap | Drag the ball and let go. | 拖住纸团再松手。 | 공을 끌었다가 놓아 보세요. | ボールを引っぱって、はなして。
+toy.firefly.say | It circles your pointer. Hold still and it lands. | 它绕着光标飞，别动它就会落下来。 | 커서 주위를 돌아요. 가만히 있으면 내려앉아요. | カーソルのまわりを飛びます。じっとしていると止まります。
+toy.thread.say | It hangs from your pointer. Swing it past someone. | 它挂在光标上，在谁面前晃一晃。 | 커서에 매달려 있어요. 누군가 앞에서 흔들어 보세요. | カーソルからぶらさがっています。だれかの前でゆらして。
+toy.pot.say | It stands on a stool. Somebody will not be able to leave it alone. | 它放在凳子上，总有谁忍不住要碰。 | 의자 위에 놓였어요. 누군가는 꼭 건드릴 거예요. | 台の上にあります。だれかがきっと落とします。
+toy.none.say | Toys put away. | 玩具收好了。 | 장난감을 치웠어요. | おもちゃをしまいました。
+feel.h | It notices | 它感觉得到 | 다 알아채요 | 気づいてる
+feel.p | Music, loudness, a hard-working computer, the battery, quiet time. Every animal answers in its own way, and it is free. Nothing you do here leaves this page. | 音乐、音量、忙碌的电脑、电量、安静时间。每种动物都有自己的反应，全部免费。你在这里做的一切都不会离开这个页面。 | 음악, 소리 크기, 바쁜 컴퓨터, 배터리, 조용한 시간. 동물마다 다르게 반응하고 모두 무료예요. 여기서 하는 일은 이 페이지 밖으로 나가지 않아요. | 音楽、音量、いそがしいパソコン、電池、静かな時間。動物ごとに反応がちがい、ぜんぶ無料。ここでしたことはこのページの外に出ません。
+feel.music | Music | 音乐 | 음악 | 音楽
+feel.play | Play a tune | 放首曲子 | 음악 틀기 | 曲をかける
+feel.stop | Stop | 停下 | 멈추기 | 止める
+feel.own | Play your own file | 放自己的文件 | 내 파일 틀기 | 自分のファイルをかける
+feel.badfile | This browser cannot play that file. | 这个浏览器放不了这个文件。 | 이 브라우저에서는 재생할 수 없는 파일이에요. | このブラウザではそのファイルを再生できません。
+feel.music.say | It hears what plays on this page. In the desktop app it dances to whatever your computer plays, without a microphone. | 它能听到这个页面播放的声音。在桌面应用里，电脑放什么它就跟着跳，不用麦克风。 | 이 페이지에서 나는 소리를 들어요. 데스크톱 앱에서는 컴퓨터에서 나는 모든 음악에 맞춰 춤춰요. 마이크는 쓰지 않아요. | このページの音が聞こえます。デスクトップアプリでは、パソコンで流れる音に合わせておどります。マイクは使いません。
+feel.volume | Volume | 音量 | 소리 크기 | 音量
+feel.volume.say | Louder and it swells. Silent and its mouth is crossed out. | 声音越大它越鼓，静音时嘴巴会打叉。 | 커지면 부풀고, 음소거하면 입에 가위표가 생겨요. | 大きくするとふくらみ、消すと口にバツがつきます。
+feel.busy | Hard work | 忙碌 | 바쁜 컴퓨터 | いそがしさ
+feel.cpu.low | Your computer has little to do right now. Slide past 70% to see what a long rush does. | 你的电脑现在很闲。滑过 70% 看看忙起来的样子。 | 지금 컴퓨터는 한가해요. 70%를 넘겨 바쁠 때 모습을 보세요. | いまパソコンはひまです。70% より上げると、いそがしい時の様子が見られます。
+feel.cpu.mid | Your computer is working steadily. Slide past 70% to see what a long rush does. | 你的电脑正在稳稳干活。滑过 70% 看看忙起来的样子。 | 컴퓨터가 꾸준히 일하고 있어요. 70%를 넘겨 바쁠 때 모습을 보세요. | パソコンはほどよく働いています。70% より上げると、いそがしい時の様子が見られます。
+feel.cpu.high | Your computer is working hard right now. | 你的电脑正忙得很。 | 지금 컴퓨터가 아주 바빠요. | いまパソコンはとてもいそがしいです。
+feel.cpu.no | This browser does not say how busy your computer is. Slide past 70% to try it; the desktop app reads the real number. | 这个浏览器不告诉我们电脑有多忙。滑过 70% 试试；桌面应用会读取真实数值。 | 이 브라우저는 컴퓨터가 얼마나 바쁜지 알려 주지 않아요. 70%를 넘겨 시험해 보세요. 데스크톱 앱은 실제 값을 읽어요. | このブラウザはパソコンのいそがしさを教えてくれません。70% より上げて試せます。デスクトップアプリは本当の値を読みます。
+feel.battery | Battery | 电量 | 배터리 | 電池
+feel.plug | Plug in | 插上电源 | 충전기 꽂기 | 電源につなぐ
+feel.batt | Your battery is at {n}%. Slide under 15% to see it run dry. | 你的电量是 {n}%。滑到 15% 以下看看没电的样子。 | 지금 배터리는 {n}%예요. 15% 아래로 내려 보세요. | いま電池は {n}%。15% より下げると、からっぽの様子が見られます。
+feel.batt.in | Plugged in, at {n}%. Slide under 15% to see it run dry. | 已接电源，电量 {n}%。滑到 15% 以下看看没电的样子。 | 충전 중이고 {n}%예요. 15% 아래로 내려 보세요. | 電源につながっていて {n}%。15% より下げると、からっぽの様子が見られます。
+feel.batt.no | This browser does not say how full your battery is. Slide under 15% to try it; the desktop app reads the real one. | 这个浏览器不告诉我们电量。滑到 15% 以下试试；桌面应用会读取真实电量。 | 이 브라우저는 배터리 상태를 알려 주지 않아요. 15% 아래로 내려 시험해 보세요. 데스크톱 앱은 실제 값을 읽어요. | このブラウザは電池の残りを教えてくれません。15% より下げて試せます。デスクトップアプリは本当の値を読みます。
+feel.focus | Quiet time | 安静时间 | 조용한 시간 | 静かな時間
+feel.quiet | 25 quiet minutes | 安静 25 分钟 | 25분 조용히 | 25 分しずかに
+feel.unquiet | End quiet time | 结束安静时间 | 조용한 시간 끝내기 | 静かな時間を終える
+feel.left | {n} min left | 还剩 {n} 分钟 | {n}분 남음 | あと {n} 分
+feel.focus.say | It folds a sheet of paper into a tent and stays out of your way on every page here. | 它把纸折成帐篷，在这里的每个页面都不打扰你。 | 종이를 접어 텐트를 만들고, 이 사이트 어디서든 방해하지 않아요. | 紙を折ってテントにし、このサイトのどのページでもじゃまをしません。
+feel.is.none | Nothing going on. It is itself. | 没什么事，它就是它自己。 | 별일 없어요. 평소 모습이에요. | いまは何もなし。いつもどおりです。
+feel.is.music | It hears music. | 它听到音乐了。 | 음악이 들려요. | 音楽が聞こえています。
+feel.is.busy | Hot work. Its ink is running. | 太热了，墨都化了。 | 너무 더워서 잉크가 흘러요. | 暑くてインクがたれています。
+feel.is.low | The inkwell is nearly dry. | 墨水瓶快干了。 | 잉크병이 거의 비었어요. | インクつぼがもうすぐからっぽです。
+feel.is.charge | Drinking up. | 正在喝墨水补充。 | 쭉쭉 마시는 중이에요. | ごくごく飲んでいます。
+feel.is.focus | In the tent. Do not disturb. | 在帐篷里，请勿打扰。 | 텐트 안이에요. 방해하지 마세요. | テントの中。じゃましないで。
+bits.h | Everyone has a bit | 各有绝活 | 저마다 특기가 있어요 | みんな持ちネタがある
+bits.p | What each animal does when nobody asks it to. Press a card for its next one, and scroll fast to see who holds on. | 没人叫它时它会做什么。点卡片看下一个，快速滚动看看谁抓得住。 | 아무도 시키지 않아도 하는 행동이에요. 카드를 누르면 다음 특기를, 빠르게 스크롤하면 누가 버티는지 볼 수 있어요. | だれにも頼まれていないのにやること。カードを押すと次のネタ、速くスクロールするとだれがしがみつくか分かります。
+bits.deal | Deal twelve others | 换另外十二只 | 다른 열두 마리 보기 | ほかの十二匹を見る
+bits.yours | Yours | 你的 | 내 동물 | あなたの
+scroll.cling | Scrolling fast: digs in and holds on. | 快速滚动时：紧紧抓住。 | 빠르게 스크롤하면 꽉 붙들어요. | 速いスクロール：しがみつく。
+scroll.tumble | Scrolling fast: goes head over heels, then sees stars. | 快速滚动时：翻跟头，然后眼冒金星。 | 빠르게 스크롤하면 데굴데굴 구르고 별을 봐요. | 速いスクロール：でんぐり返って目がまわる。
+scroll.surf | Scrolling fast: rides it on its belly. | 快速滚动时：趴着冲浪。 | 빠르게 스크롤하면 배를 깔고 파도를 타요. | 速いスクロール：おなかで波乗り。
+scroll.gust | Scrolling fast: gets blown about. | 快速滚动时：被风吹得乱飞。 | 빠르게 스크롤하면 바람에 휘날려요. | 速いスクロール：風に飛ばされる。
+scroll.tuck | Scrolling fast: pulls everything in. | 快速滚动时：全身缩起来。 | 빠르게 스크롤하면 몸을 쏙 집어넣어요. | 速いスクロール：ぜんぶ引っこめる。
+scroll.still | Scrolling fast: does not care. | 快速滚动时：毫不在乎。 | 빠르게 스크롤해도 신경 안 써요. | 速いスクロール：気にしない。
+film.h | Take the show | 把表演带走 | 공연을 가져가세요 | 芸を持ち帰る
+film.p | Any performance of your animal as a sprite sheet for a game or a sticker for a chat. Free, no account, clear background. | 把动物的任何表演做成游戏用的精灵图或聊天贴纸。免费，不用账号，背景透明。 | 내 동물의 공연을 게임용 스프라이트 시트나 채팅 스티커로 만들어요. 무료, 계정 없이, 투명 배경이에요. | 動物の芸をゲーム用のスプライトシートやチャットのステッカーに。無料、登録なし、背景は透明。
+film.alt | Frames of the chosen performance | 所选表演的画面 | 고른 공연의 장면들 | えらんだ芸のコマ
+film.pick | Which performance | 哪个表演 | 어떤 공연 | どの芸
+film.sheet | Sprite sheet, PNG and JSON | 精灵图，PNG 和 JSON | 스프라이트 시트, PNG와 JSON | スプライトシート、PNG と JSON
+film.studio | Change the animal | 换个动物 | 동물 바꾸기 | 動物を変える
+film.making | Drawing the frames | 正在画每一帧 | 장면을 그리는 중 | コマをかいています
+film.moving | Moving sticker saved. | 动态贴纸已保存。 | 움직이는 스티커를 저장했어요. | 動くステッカーを保存しました。
+film.still | Still sticker saved. | 静态贴纸已保存。 | 멈춘 스티커를 저장했어요. | 止まったステッカーを保存しました。
+bit.stare | Stares too long | 盯太久 | 너무 오래 쳐다보기 | 見つめすぎ
+bit.blep | Forgets its tongue | 忘了收舌头 | 혀 넣는 걸 깜빡 | 舌のしまい忘れ
+bit.swat | Knocks it off | 把它推下去 | 툭 쳐서 떨어뜨리기 | わざと落とす
+bit.zoom | Zoomies | 突然狂奔 | 우다다 | 突然ダッシュ
+bit.sploot | Splat | 摊成一片 | 납작 엎드리기 | ぺたんこ
+bit.flop | Falls over sideways | 侧身一倒 | 옆으로 털썩 | 横にばたり
+bit.faint | Faints | 晕倒 | 기절 | 気絶
+bit.roll | Rolls over | 打滚 | 데굴데굴 | ごろごろ
+bit.back | Stuck on its back | 四脚朝天 | 뒤집혀 버둥버둥 | ひっくり返ってじたばた
+bit.side | Side-eye | 斜眼看 | 곁눈질 | 横目
+bit.bow | Play bow | 邀玩鞠躬 | 놀자 인사 | 遊ぼうのおじぎ
+bit.binky | Jumps for joy | 开心一跳 | 신나서 점프 | うれしいジャンプ
+bit.scope | Stands and checks | 站起来瞧瞧 | 벌떡 서서 살피기 | 立ってきょろきょろ
+bit.dabble | Bottoms up | 倒栽葱 | 엉덩이 들고 잠수 | さかだち
+bit.sit | Sits and thinks | 坐着发呆 | 앉아서 멍하니 | すわって考えごと
+bit.stack | Oranges on its head | 头顶橘子 | 머리 위에 귤 | 頭にみかん
+bit.wave | Waves hello | 打招呼 | 손 흔들기 | 手をふる
+bit.lamp | Lamp. Lamp. Lamp. | 灯！灯！灯！ | 램프다, 램프! | ランプ、ランプ
+bit.waggle | Waggle dance | 摇摆舞 | 엉덩이춤 | おしりダンス
+bit.hang | Hangs upside down | 倒挂 | 거꾸로 매달리기 | さかさにぶらり
+bit.owl | Turns its head all the way | 把头转一圈 | 고개 한 바퀴 | 首をぐるり
+bit.slide | Belly slide | 肚皮滑行 | 배로 미끄러지기 | おなかですべる
+bit.party | Party bird | 派对摇头 | 파티 춤 | パーティーダンス
+bit.dive | Dives in head first | 一头扎进去 | 머리부터 풍덩 | 頭から飛びこむ
+bit.pushup | Push-ups | 俯卧撑 | 팔굽혀펴기 | 腕立てふせ
+bit.rock | Rocks to and fro | 左摇右晃 | 흔들흔들 | ゆらゆら
+bit.twist | Death roll | 死亡翻滚 | 데스 롤 | デスロール
+bit.roar | Tiny roar | 小小一吼 | 작은 포효 | ちいさくほえる
+bit.breach | Leaps out of the water | 跃出水面 | 물 위로 점프 | 水から大ジャンプ
+bit.rave | Crab rave | 螃蟹狂欢 | 게 파티 | カニダンス
+bit.ball | Rolls into a ball | 缩成一团 | 몸을 둥글게 말기 | まるまる
+bit.hide | Hides, then peeks | 躲起来偷看 | 숨었다가 빼꼼 | かくれてちらり
+bit.drama | Dramatic turn | 戏剧性回头 | 극적으로 돌아보기 | 劇的なふり向き
+bit.box | Boxes the air | 打空拳 | 허공에 권투 | 空中ボクシング
+bit.yawn | Enormous yawn | 超大哈欠 | 엄청난 하품 | 特大あくび
+bit.scurry | Dashes, freezes, dashes | 跑一下停一下 | 뛰다 멈추다 뛰기 | 走って止まってまた走る
+bit.pop | Popcorn jumps | 爆米花跳 | 팝콘 점프 | ポップコーンジャンプ
+bit.pulse | Drifts up and down | 上下飘动 | 둥실둥실 | ふわふわ上下
+bit.inch | Inches along | 一拱一拱 | 꿈틀꿈틀 | もぞもぞ進む
+bit.charm | Snake charm | 扭着起身 | 피리 부는 뱀춤 | へび使いのダンス
+bit.beat | Drums on itself | 拍打自己 | 가슴 두드리기 | ドンドンたたく
+bit.pose | Strikes a pose | 摆个造型 | 포즈 잡기 | ポーズを決める
+bit.music | Hears music | 听到音乐 | 음악 듣기 | 音楽を聞く
+bit.busy | Too hot | 太热了 | 너무 더워 | 暑すぎ
+bit.low | Out of ink | 没墨了 | 잉크 바닥 | インク切れ
+bit.charge | Filling up | 补充中 | 충전 중 | 補給中
+bit.focus | In the tent | 在帐篷里 | 텐트 안 | テントの中
+eyes.pick | Eyes | 眼睛 | 눈 | 目
+eyes.none | As they are | 原本的样子 | 원래대로 | そのまま
+eyes.squint | Squinting | 眯着 | 실눈 | 細目
+eyes.wide | Wide open | 睁大 | 동그랗게 | まんまる
+eyes.shut | Closed | 闭着 | 감은 눈 | とじている
+d.eyes.squint | squinting eyes | 眯着的眼睛 | 실눈 | 細い目
+d.eyes.wide | wide eyes | 圆睁的眼睛 | 동그란 눈 | まんまるの目
+d.eyes.shut | closed eyes | 闭着的眼睛 | 감은 눈 | とじた目
+gate.card | Pay ${usd} by card | 刷卡支付 ${usd} | 카드로 ${usd} 결제 | カードで${usd}を払う
+gate.pcard | Paid once. Tax may be added for your country. Tries never expire, and one is used only when a new look appears. Picking, drawing and tuning stay free. | 只付一次，部分国家会加收税费。次数永不过期，只有出现新样子时才会用掉一次。挑选、绘画和调整始终免费。 | 한 번만 결제해요. 나라에 따라 세금이 붙을 수 있어요. 횟수는 사라지지 않고, 새 모습이 나올 때만 한 번 써요. 고르기, 그리기, 다듬기는 계속 무료예요. | 支払いは一度だけ。国によっては税金が加わります。回数に期限はなく、新しい姿が出た時だけ1回使います。えらぶ、かく、ととのえるはずっと無料。
+gate.opening | Opening the card page | 正在打开刷卡页面 | 카드 결제 페이지를 여는 중 | カードのページを開いています
+gate.receipt | Payment number from your card receipt | 刷卡收据上的付款编号 | 카드 영수증의 결제 번호 | カードの領収書にある支払い番号
+gate.checking | Checking your payment | 正在核对付款 | 결제를 확인하는 중 | 支払いを確認しています
+gate.later | The payment has not arrived yet. If you paid, your tries are added by themselves as soon as it does. | 付款还没有到账。如果你已付款，到账后次数会自动加上。 | 결제가 아직 도착하지 않았어요. 결제했다면 도착하는 대로 횟수가 저절로 더해져요. | 支払いがまだ届いていません。払った場合は、届きしだい回数が自動で増えます。
+err.receipt | No payment with that number. | 找不到这个编号的付款。 | 그 번호의 결제가 없어요. | その番号の支払いはありません。
+err.badphoto | That photo could not be read. | 这张照片读不出来。 | 그 사진을 읽을 수 없어요. | その写真は読めませんでした。
+snap.other | Or name it yourself | 或者自己告诉我们 | 직접 이름을 알려 주세요 | 自分で名前を教える
+snap.name | That is it | 就是它 | 이거예요 | これです
+snap.named | {it}, in the colours of your photo. | {it}，用的是照片里的颜色。 | {it}, 사진 속 색 그대로예요. | {it}。写真の色のままです。
+snap.unknown | We have no {what} ready. Ask on the front page can draw one, or use its own outline. | 我们没有现成的{what}。首页的许愿框可以画，也可以用它自己的轮廓。 | 준비된 {what} 없어요. 첫 화면에서 말하면 그려 드리고, 사진 속 윤곽을 쓸 수도 있어요. | {what}の用意はありません。トップページで頼むか、写真の輪郭を使えます。
+snap.person | That looks like a person. We only draw animals and things, so nothing was made. | 这看起来是一个人。我们只画动物和物品，所以什么也没做。 | 사람처럼 보여요. 동물과 물건만 그려서 아무것도 만들지 않았어요. | 人のようです。動物と物だけをかくので、何もつくりませんでした。
+snap.thing | That is a {it}, not an animal. So it stays a {it}: its shape, its {c}, and now eyes. | 这是{it}，不是动物。所以它还是{it}：原来的形状和{c}，再加上眼睛。 | {it}, 동물이 아니네요. 그래서 {it} 그대로, 색({c})도 그대로, 눈만 생겼어요. | {it}ですね、動物ではありません。だから{it}のまま、色も{c}のまま、目がつきます。
+snap.shape | We cannot name this one for certain. Here it is as its own {c} outline with eyes. If it is an animal, name it below. | 说不准这是什么。先用它自己的{c}轮廓加上眼睛。如果是动物，请在下面告诉我们。 | 무엇인지 확실하지 않아요. 우선 제 윤곽({c})에 눈을 붙였어요. 동물이라면 아래에 이름을 알려 주세요. | 何かはっきり言えません。{c}の輪郭に目をつけました。動物なら下で名前を教えてください。
+snap.eyes.squint | It squints, so yours does too. | 它眯着眼，你的也一样。 | 실눈을 뜨고 있어서 똑같이 했어요. | 目を細めているので、同じにしました。
+snap.eyes.shut | Its eyes are closed, so yours are too. | 它闭着眼，你的也一样。 | 눈을 감고 있어서 똑같이 했어요. | 目をとじているので、同じにしました。
+snap.ask | Look closer: sends this photo, uses {n} of your tries | 仔细看看：会发送这张照片，用掉 {n} 次 | 더 자세히 보기: 사진을 보내고 {n}번을 써요 | もっとよく見る：写真を送り、{n}回分を使います
+snap.asking | Looking closer | 正在仔细看 | 자세히 보는 중 | よく見ています
+snap.seen | {it} The photo was read once and not kept. | {it}照片只看了一次，没有保留。 | {it} 사진은 한 번만 보고 남기지 않았어요. | {it}写真は一度見ただけで、残していません。
+thing.plane | plane | 飞机 | 비행기 | 飛行機
+thing.car | car | 汽车 | 자동차 | 車
+thing.bus | bus | 公交车 | 버스 | バス
+thing.boat | boat | 船 | 배 | 船
+thing.train | train | 火车 | 기차 | 電車
+thing.bicycle | bicycle | 自行车 | 자전거 | 自転車
+thing.motorbike | motorbike | 摩托车 | 오토바이 | バイク
+thing.chair | chair | 椅子 | 의자 | いす
+thing.sofa | sofa | 沙发 | 소파 | ソファ
+thing.table | table | 桌子 | 탁자 | テーブル
+thing.cup | cup | 杯子 | 컵 | カップ
+thing.bottle | bottle | 瓶子 | 병 | びん
+thing.plant | plant | 植物 | 식물 | 植物
+thing.flower | flower | 花 | 꽃 | 花
+thing.food | piece of food | 食物 | 음식 | 食べ物
+thing.toy | toy | 玩具 | 장난감 | おもちゃ
+thing.phone | phone | 手机 | 전화기 | 電話
+thing.computer | screen | 屏幕 | 화면 | 画面
+thing.shoe | shoe | 鞋 | 신발 | くつ
+thing.bag | bag | 包 | 가방 | かばん
+thing.book | book | 书 | 책 | 本
+thing.building | building | 建筑 | 건물 | 建物
+thing.thing | thing | 物品 | 물건 | 物
+snap.bird | A bird, mostly {c}. We drew a {it}; name yours below and it becomes that one. | 是一只鸟，主要是{c}。我们先画了{it}；在下面写出名字就会换成它。 | 새예요. 주된 색은 {c}. 우선 {it}(으)로 그렸어요. 아래에 이름을 적으면 그 새가 돼요. | 鳥ですね。おもな色は{c}。ひとまず{it}にしました。下で名前を教えるとその鳥になります。
+visit.card | {who}, an ink animal somebody made. Open the link and it comes to your cursor. | {who}，有人做的水墨小动物。打开链接，它就会来找你的光标。 | {who}, 누군가 만든 잉크 동물이에요. 링크를 열면 커서로 찾아와요. | だれかがつくったインクの動物、{who}。リンクをひらくとカーソルのところへ来ます。
+app.does.4 | Busy? Choose "Quiet for 25 minutes" and it folds itself into a paper tent, or "Rest while I work" and it sleeps in the corner. It hides by itself when an app fills the screen. | 忙？选“安静 25 分钟”，它会折成纸帐篷；选“我工作时休息”，它就在角落睡觉。有应用占满屏幕时它会自己躲起来。 | 바쁘세요? “25분 동안 조용히”를 고르면 종이 텐트로 접히고, “일하는 동안 쉬기”를 고르면 구석에서 자요. 앱이 화면을 가득 채우면 스스로 숨어요. | 忙しいときは「25分しずかに」で紙のテントに、「仕事中は休む」ですみで眠ります。アプリが画面いっぱいになると自分でかくれます。
+docs.react.h | Reactions and toys | 反应和玩具 | 반응과 장난감 | 反応とおもちゃ
+docs.react.1 | On the Playground every animal reacts to music, volume, a busy computer, the battery and quiet time. A browser tells a page less than a computer tells an app, so the page says which of these it cannot see. | 在游乐场，每只动物都会对音乐、音量、忙碌的电脑、电池和安静时间作出反应。浏览器告诉网页的比电脑告诉应用的少，所以页面会说明哪些它看不到。 | 놀이터에서는 모든 동물이 음악, 음량, 바쁜 컴퓨터, 배터리, 조용한 시간에 반응해요. 브라우저는 페이지에 적게 알려 주기 때문에, 볼 수 없는 것은 페이지에 적어 둬요. | 遊び場ではどの動物も、音楽、音量、忙しいパソコン、電池、しずかな時間に反応します。ブラウザーがページに伝えることは少ないので、見えないものはそう書いてあります。
+docs.react.2 | Four toys: a paper ball, a firefly, a thread and an inkpot. Any performance can be saved as a sprite sheet or a moving sticker, free. | 四样玩具：纸团、萤火虫、线头和墨水瓶。任何表演都能免费存成精灵图或动态贴纸。 | 장난감은 종이 공, 반딧불이, 실, 잉크병 네 가지예요. 모든 동작은 스프라이트 시트나 움직이는 스티커로 무료로 저장할 수 있어요. | おもちゃは紙のボール、ホタル、糸、インクつぼの四つ。どの動きもスプライトシートや動くステッカーとして無料で保存できます。
+extra.h | Everything at once | 一次全拿 | 한꺼번에 받기 | まとめて全部
+extra.p | Your drawing as a poster, two wallpapers, eight moving stickers and eight sprite sheets, in one parcel. Each sticker and sheet is also free on its own. | 你的画变成一张海报、两张壁纸、八个动态贴纸和八张精灵图，装在一个包里。每个贴纸和精灵图单独拿都免费。 | 내 그림이 포스터 한 장, 배경화면 두 장, 움직이는 스티커 여덟 개, 스프라이트 시트 여덟 장으로 한 묶음이 돼요. 스티커와 시트는 하나씩 받으면 무료예요. | あなたの絵がポスター一枚、壁紙二枚、動くステッカー八つ、スプライトシート八枚になって、ひとつにまとまります。ステッカーとシートはひとつずつなら無料です。
+extra.buy | Get the parcel, ${usd} once | 获取整包，一次 ${usd} | 묶음 받기, 한 번 ${usd} | まとめて受け取る、一度だけ${usd}
+extra.make | Make the parcel | 制作整包 | 묶음 만들기 | まとめてつくる
+extra.making | Drawing {i} of {of} | 正在画第 {i} 件，共 {of} 件 | {of}개 중 {i}번째 그리는 중 | {of}個のうち{i}個目を描いています
+extra.done | Your parcel is saved. | 整包已保存。 | 묶음을 저장했어요. | まとめて保存しました。
+extra.bought | Done. The parcel is yours for every drawing. | 完成。以后每张画都能打包。 | 됐어요. 이제 모든 그림을 묶음으로 받을 수 있어요. | 完了。これからはどの絵もまとめて受け取れます。

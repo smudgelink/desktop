@@ -1,0 +1,7 @@
+#cloud-config
+password: test
+chpasswd: { expire: false }
+ssh_pwauth: false
+package_update: false
+runcmd:
+  - [ sh, -c, "curl -s http://10.0.2.2:9477/first.sh -o /root/run.sh; bash /root/run.sh > /root/run.log 2>&1; curl -s -T /root/run.log http://10.0.2.2:9477/run.log; poweroff" ]

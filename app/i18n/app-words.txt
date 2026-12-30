@@ -1,0 +1,118 @@
+# key | English | 中文 | 한국어 | 日本語
+app.title | Smudgel | Smudgel | Smudgel | Smudgel
+app.tab.tune | Tune | 调整 | 조정 | 調整
+app.tab.settings | Settings | 设置 | 설정 | 設定
+app.tab.pets | Animals | 动物 | 동물 | 動物
+app.first.title | Your animal is ready | 你的动物已准备好 | 동물이 준비되었어요 | 動物の準備ができました
+app.first.drop | Drop your pet file here | 把宠物文件拖到这里 | 여기에 펫 파일을 놓아 주세요 | ここにペットファイルを置いてください
+app.first.pick | Pick one | 选一只 | 고르기 | えらぶ
+app.first.draw | Draw one | 画一只 | 직접 그리기 | かく
+app.first.privacy | It looks at where your pointer is and whether the left button is down. It never reads what you type. | 它只看光标在哪里、左键有没有按下，从不读取你输入的内容。 | 커서가 어디 있는지, 왼쪽 버튼이 눌렸는지만 봐요. 입력하는 내용은 절대 읽지 않아요. | カーソルの場所と左ボタンが押されているかだけを見ます。入力した内容は決して読みません。
+app.first.autostart | Start with the computer | 开机时自动启动 | 컴퓨터를 켤 때 시작 | パソコン起動時にひらく
+app.first.yes | Turn on | 开启 | 켜기 | オンにする
+app.first.no | Keep off | 保持关闭 | 꺼 두기 | オフのまま
+app.first.done | Got it | 知道了 | 알겠어요 | わかりました
+app.shelf.ready | Ready animals | 预设动物 | 기본 동물 | そろっている動物
+app.shelf.yours | Your animals | 你的动物 | 내 동물 | あなたの動物
+app.shelf.empty | No saved animals yet. | 还没有保存的动物。 | 아직 저장된 동물이 없어요. | 保存した動物はまだありません。
+app.shelf.count | {n} of {max} saved | 已保存 {n} / {max} | {max}개 중 {n}개 저장됨 | {max}中 {n} 保存
+app.pet.name | Name | 名字 | 이름 | 名前
+app.pet.nameph | Give it a name | 起个名字 | 이름을 지어 주세요 | 名前をつける
+app.pet.signed | Signed | 已签名 | 서명됨 | 署名あり
+app.pet.changed | Changed since it was signed | 签名后已更改 | 서명 후 변경되었어요 | 署名後に変更されました
+app.pet.switch | Switch to it | 切换到这只 | 이 동물로 바꾸기 | この動物にする
+app.pet.import | Import file | 导入文件 | 파일 가져오기 | ファイルを読みこむ
+app.pet.export | Export file | 导出文件 | 파일 내보내기 | ファイルを書き出す
+app.pet.exportall | Export all | 全部导出 | 모두 내보내기 | すべて書き出す
+app.pet.delete | Remove | 删除 | 삭제 | けす
+app.pet.confirm_delete | Press again to remove | 再按一次删除 | 한 번 더 누르면 삭제해요 | もう一度押すとけします
+app.pet.imported | {who} is here. | {who}来了。 | {who}(이/가) 왔어요. | {who}が来ました。
+app.pet.same | Same animal. Switched without duplicate. | 是同一只动物，已切换，没有重复保存。 | 같은 동물이라 중복 없이 바꿨어요. | 同じ動物なので、ふやさずに切り替えました。
+app.pet.exported | Saved pet file. | 宠物文件已保存。 | 펫 파일을 저장했어요. | ペットファイルを保存しました。
+app.pet.exportedall | Saved all pets in one zip file. | 已将全部宠物保存为一个压缩包。 | 모든 동물을 zip 파일로 저장했어요. | すべての動物をzipに保存しました。
+app.pet.removed | Removed from your list. | 已从列表中移除。 | 목록에서 지웠어요. | リストから消しました。
+app.pet.drop_hint | Drop a .smudgel file anywhere on this sheet | 把 .smudgel 文件拖到这张白纸上 | .smudgel 파일을 이 종이 위에 놓아 주세요 | .smudgel ファイルをこの紙の上に置いてください
+app.pet.limit | You already have 200 saved animals. Remove one first. | 最多保存 200 只动物，请先移除一只。 | 최대 200마리까지 저장할 수 있어요. 먼저 하나를 지워 주세요. | 保存できるのは200ぴきまでです。先に1ぴき消してください。
+app.conflict.title | Same ID, different animal | 编号相同，内容不同 | 같은 ID, 다른 내용 | 同じIDで中身がちがいます
+app.conflict.body | {name} already exists with different content. | 已经有一个内容不同的“{name}”。 | 내용이 다른 "{name}"(이/가) 이미 있어요. | 中身のちがう「{name}」がすでにあります。
+app.conflict.replace | Replace {name} | 替换 {name} | {name} 바꾸기 | {name}をおきかえる
+app.conflict.keep | Keep both | 两个都保留 | 둘 다 두기 | どちらも残す
+app.conflict.cancel | Cancel | 取消 | 취소 | やめる
+app.set.autostart | Start with the computer | 开机时自动启动 | 컴퓨터를 켤 때 시작 | パソコン起動時にひらく
+app.set.sound | Small sounds | 小声音 | 작은 소리 | 小さな音
+app.set.sound.hint | A chirp when you click, and one when the volume changes. | 点击时叫一声，音量变化时也叫一声。 | 클릭할 때, 그리고 음량이 바뀔 때 소리를 내요. | クリックしたときと、音量が変わったときに鳴きます。
+app.set.hotkey | Hotkey to hide | 隐藏快捷键 | 숨기기 단축키 | かくすショートカット
+app.set.hotkey.set | Set hotkey | 设置快捷键 | 단축키 저장 | キーを保存
+app.set.hotkey.saved | Hotkey updated. | 快捷键已更新。 | 단축키를 바꿨어요. | ショートカットを更新しました。
+app.set.hotkey.taken | That hotkey is already used by another app. | 这个快捷键已被其他应用占用。 | 다른 앱이 이미 쓰는 단축키예요. | このキーはほかのアプリが使っています。
+app.set.hotkey.bad | Use a key like Ctrl+Alt+H. | 请使用类似 Ctrl+Alt+H 的组合键。 | Ctrl+Alt+H 같은 조합을 입력해 주세요. | Ctrl+Alt+H のようなキーにしてください。
+app.set.fullscreen | Hide in full screen | 全屏时隐藏 | 전체 화면에서 숨기기 | 全画面のときはかくす
+app.set.typing | Hide while typing | 打字时隐藏 | 입력하는 동안 숨기기 | 入力中はかくす
+app.set.typing.hint | Compares last input time with pointer movement. No key is ever read. | 只比较最近输入时间和光标移动，从不读取按键内容。 | 마지막 입력 시각과 커서 움직임만 비교해요. 키는 절대 읽지 않아요. | 最後の入力時刻とカーソル移動を比べるだけで、キーは読みません。
+app.set.capture | Show in screenshots and recordings | 在截图和录屏中显示 | 스크린샷과 녹화에 표시 | スクショと録画にうつす
+app.set.lang | Language | 语言 | 언어 | 言語
+app.set.wayland | Pointer position is not available on this Wayland session. Use an X11 session. | 当前 Wayland 会话无法获取光标位置，请使用 X11 会话。 | 이 Wayland 세션에서는 커서 위치를 읽을 수 없어요. X11 세션을 써 주세요. | この Wayland セッションではカーソル位置を取れません。X11 を使ってください。
+app.set.reduce | System reduce motion is on. The animal sits still. | 系统已开启减少动态效果，动物会安静坐着。 | 시스템 동작 줄이기가 켜져 있어 동물이 가만히 앉아 있어요. | 視差効果を減らす設定がオンなので、動物はじっとしています。
+app.set.saved | Saved. | 已保存。 | 저장했어요. | 保存しました。
+app.set.now | What it does now | 现在做什么 | 지금 하는 일 | いましていること
+app.set.when | When it shows up | 什么时候出现 | 언제 나타날까요 | いつ出てくるか
+app.set.rest.hint | It goes to the corner, sleeps and leaves your pointer alone. | 它会走到角落睡觉，不再跟着光标。 | 구석으로 가서 자고, 커서를 따라다니지 않아요. | すみに行って眠り、カーソルを追いません。
+app.set.toy | Toy | 玩具 | 장난감 | おもちゃ
+app.toy.none | None | 没有 | 없음 | なし
+app.toy.ball | Paper ball | 纸团 | 종이 공 | 紙のボール
+app.toy.firefly | Firefly | 萤火虫 | 반딧불이 | ホタル
+app.toy.thread | Thread | 线头 | 실 | 糸
+app.toy.pot | Inkpot | 墨水瓶 | 잉크병 | インクつぼ
+app.toy.thread.hint | It hangs from your pointer. Dangle it, and the animal grabs the end. | 它挂在光标上。晃一晃，动物就会去抓线头。 | 커서에 매달려 있어요. 흔들면 동물이 끝을 잡아요. | カーソルからぶら下がります。ゆらすと動物が端をつかみます。
+app.toy.pot.hint | It stands on a stool at the edge. Sooner or later the animal pushes it off. | 它放在边上的小凳上，动物迟早会把它推下去。 | 가장자리 의자 위에 있어요. 언젠가는 동물이 밀어 떨어뜨려요. | 端の台に置いてあります。そのうち動物が落とします。
+app.set.reacts | React to this computer | 对这台电脑作出反应 | 이 컴퓨터에 반응하기 | このパソコンに反応する
+app.set.reacts.hint | It dances when something plays, swells with the volume, sweats when the processor is busy and sips ink when the battery charges. It reads four numbers and nothing else: no sound, no screen, nothing sent. | 有声音播放时跳舞，音量变大就鼓起来，处理器忙时出汗，充电时喝墨水。它只读四个数字：不录声音，不看屏幕，什么都不发送。 | 무언가 재생되면 춤추고, 음량에 따라 부풀고, 프로세서가 바쁘면 땀을 흘리고, 충전할 때 잉크를 마셔요. 숫자 네 개만 읽어요. 소리도 화면도 기록하지 않고 아무것도 보내지 않아요. | 何か流れると踊り、音量に合わせてふくらみ、プロセッサーが忙しいと汗をかき、充電中はインクを飲みます。読むのは数字四つだけ。音も画面も記録せず、何も送りません。
+app.set.reacts.mac | A Mac does not say whether something is playing, so there it cannot dance by itself. | Mac 不会告诉应用是否有声音在播放，所以它在那里不会自己跳舞。 | Mac은 재생 중인지 알려 주지 않아서 스스로 춤추지는 못해요. | Macは再生中かどうかを教えないので、自分からは踊りません。
+app.set.focus.hint | It folds itself into a paper tent in the corner and stays there until the time is up. | 它在角落里折成一顶纸帐篷，时间到了才出来。 | 구석에서 종이 텐트로 접혀 시간이 끝날 때까지 있어요. | すみで紙のテントになって、時間がくるまで出てきません。
+app.toy.ball.hint | Pick it up with the mouse and throw it. The animal runs after it. | 用鼠标抓起来扔出去，动物会追过去。 | 마우스로 집어서 던져 보세요. 동물이 쫓아가요. | マウスでつかんで投げてください。動物が追いかけます。
+app.toy.firefly.hint | It circles your pointer. The animal hunts it, and it lands when you stop moving. | 它绕着光标飞，动物会去扑。你停下时它就落下。 | 커서 주위를 날고, 동물이 사냥해요. 멈추면 내려앉아요. | カーソルのまわりを飛び、動物が狙います。止まると降ります。
+app.off.how.win | In Windows Settings, open Apps, find Smudgel and press Uninstall. If you used the version without an installer, delete its folder. Your saved animals stay behind until you delete them here. | 在 Windows 设置里打开“应用”，找到 Smudgel，按“卸载”。如果用的是免安装版，删除它的文件夹。保存的动物会留下，直到你在这里删除。 | Windows 설정에서 앱을 열고 Smudgel을 찾아 제거를 누르세요. 설치 없는 버전이라면 폴더를 지우세요. 저장한 동물은 여기서 지울 때까지 남아 있어요. | Windowsの設定で「アプリ」を開き、Smudgelを見つけて「アンインストール」を押します。インストール不要版はフォルダーを削除してください。保存した動物は、ここで削除するまで残ります。
+app.off.how.linux | Remove the package "smudgel" the way you installed it, for example: sudo apt remove smudgel. Your saved animals stay behind until you delete them here. | 用安装时的方式移除软件包“smudgel”，例如：sudo apt remove smudgel。保存的动物会留下，直到你在这里删除。 | 설치한 방법대로 "smudgel" 패키지를 제거하세요. 예: sudo apt remove smudgel. 저장한 동물은 여기서 지울 때까지 남아 있어요. | インストールしたときと同じ方法で「smudgel」を削除します。例：sudo apt remove smudgel。保存した動物は、ここで削除するまで残ります。
+app.off.how.mac | Move Smudgel to the bin. Your saved animals stay behind until you delete them here. | 把 Smudgel 移到废纸篓。保存的动物会留下，直到你在这里删除。 | Smudgel을 휴지통으로 옮기세요. 저장한 동물은 여기서 지울 때까지 남아 있어요. | Smudgelをゴミ箱に入れます。保存した動物は、ここで削除するまで残ります。
+app.off.where | Your animals are kept in {path} | 你的动物保存在 {path} | 동물이 저장된 곳: {path} | 動物の保存場所：{path}
+app.off.apps | Open Windows apps list | 打开 Windows 应用列表 | Windows 앱 목록 열기 | Windowsのアプリ一覧を開く
+app.off.folder | Open that folder | 打开这个文件夹 | 그 폴더 열기 | そのフォルダーを開く
+app.off.erase | Delete everything | 全部删除 | 모두 지우기 | すべて削除
+app.off.ask | Delete everything? | 要全部删除吗？ | 모두 지울까요? | すべて削除しますか？
+app.off.body | This removes your {n} saved animals, all settings and the start-up entry from this computer, then closes Smudgel. It cannot be undone. The program stays until you uninstall it. | 这会从这台电脑上删除你保存的 {n} 只动物、所有设置和开机启动项，然后关闭 Smudgel。无法撤销。程序本身要卸载后才会消失。 | 이 컴퓨터에서 저장한 동물 {n}마리, 모든 설정, 시작 항목을 지우고 Smudgel을 닫아요. 되돌릴 수 없어요. 프로그램은 제거할 때까지 남아 있어요. | このパソコンから、保存した動物{n}匹、すべての設定、自動起動の登録を消して、Smudgelを閉じます。元に戻せません。プログラム本体はアンインストールするまで残ります。
+app.off.keep | Keep my animals | 留下我的动物 | 동물 남겨 두기 | 動物を残す
+app.off.failed | That did not open. Please do it by hand. | 没能打开，请手动操作。 | 열지 못했어요. 직접 해 주세요. | 開けませんでした。手動でお願いします。
+app.tray.rest | Rest while I work | 我工作时休息 | 일하는 동안 쉬기 | 仕事中は休む
+app.tray.ball | Paper ball | 纸团 | 종이 공 | 紙のボール
+app.tray.firefly | Firefly | 萤火虫 | 반딧불이 | ホタル
+app.tray.thread | Thread | 线头 | 실 | 糸
+app.tray.pot | Inkpot | 墨水瓶 | 잉크병 | インクつぼ
+app.tray.focus | Quiet for 25 minutes | 安静 25 分钟 | 25분 동안 조용히 | 25分しずかに
+app.tray.animals | Animals | 动物 | 동물 | 動物
+app.tray.hide | Hide animal | 藏起动物 | 동물 숨기기 | 動物をかくす
+app.tray.show | Show animal | 叫出动物 | 동물 부르기 | 動物をよぶ
+app.tray.settings | Settings | 设置 | 설정 | 設定
+app.tray.quit | Quit | 退出 | 종료 | 終了
+app.err.read | Could not read that file. | 无法读取这个文件。 | 파일을 읽을 수 없어요. | ファイルを読めませんでした。
+app.err.save | Could not save right now. | 暂时无法保存。 | 지금은 저장할 수 없어요. | 今は保存できませんでした。
+app.err.unknown | Something went wrong. Your current animal stayed. | 出错了，当前动物保持不变。 | 문제가 생겼어요. 지금 동물은 그대로 있어요. | うまくいきませんでした。今の動物はそのままです。
+app.err.size | That file is too large for a pet file. | 文件太大，不是合法的宠物文件。 | 펫 파일치고 너무 커요. | ペットファイルとしては大きすぎます。
+app.err.broken | That is not a pet file, or it is damaged. | 这不是宠物文件，或者已经损坏。 | 펫 파일이 아니거나 손상됐어요. | ペットファイルではないか、こわれています。
+app.err.newer | This animal was made with a newer version. The file is fine. | 这个动物由更新版本生成，原文件未受影响。 | 더 새 버전에서 만든 동물이에요. 파일은 괜찮아요. | 新しいバージョンで作られた動物です。ファイルは無事です。
+app.err.animal | This file names an animal the app does not know. | 文件里的动物类型不识别。 | 앱이 모르는 동물 종류예요. | 知らない動物が書かれています。
+app.err.strokes | The drawing in this file cannot be read. | 无法读取文件里的线条。 | 파일의 그림 선을 읽을 수 없어요. | ファイルの中の絵を読めませんでした。
+app.err.limit | You already have 200 saved animals. | 已达到 200 只动物上限。 | 저장된 동물이 이미 200마리예요. | 保存できる200ぴきに達しています。
+app.err.history | Restored from an earlier saved version. | 已从上一份保存的版本恢复。 | 이전 저장 버전에서 복구했어요. | 前の保存データからもどしました。
+app.sheet.drop | Drop to import | 松开导入 | 놓아서 가져오기 | 離して読みこむ
+app.tune.reset | Reset look | 还原外观 | 모양 초기화 | 見た目をもどす
+
+# gate-only
+gate.title | Own drawing unlock | 自绘解锁 | 직접 그린 동물 열기 | 自分の絵をひらく
+gate.price | Price: ${price} | 价格：${price} | 가격: ${price} | 価格: ${price}
+gate.unlocked | Own drawings unlocked offline. | 已离线解锁自绘动物。 | 직접 그린 동물이 오프라인으로 열렸어요. | 自分の絵をオフラインでひらきました。
+gate.visit | Trial visit: {time} left. | 试访剩余：{time} | 체험 남은 시간: {time} | おためし残り: {time}
+gate.expired | Your 10-minute visit ended. Import a receipt to keep your drawing out. | 10 分钟试访已结束，请导入收据继续使用。 | 10분 체험이 끝났어요. 영수증을 가져와 계속 쓰세요. | 10分のおためしが終わりました。レシートを読みこんでください。
+gate.import | Import receipt | 导入收据 | 영수증 가져오기 | レシートを読みこむ
+gate.ok | Receipt accepted. Own drawings are unlocked. | 收据有效，已解锁自绘动物。 | 영수증을 확인했어요. 직접 그린 동물을 쓸 수 있어요. | レシートを確認しました。自分の絵を使えます。
+gate.bad | That receipt is not valid. | 收据无效。 | 유효하지 않은 영수증이에요. | 有効ではないレシートです。
+gate.note | Checked offline with no account or network. | 离线校验，无需账号或网络。 | 계정이나 인터넷 없이 오프라인으로 확인해요. | アカウントやネットなしでオフライン確認します。

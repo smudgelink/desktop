@@ -1,0 +1,74 @@
+[package]
+name = "smudgel-desktop"
+version = "0.1.0"
+description = "Smudgel desktop ink animal companion."
+authors = ["Smudgel"]
+edition = "2021"
+
+[[bin]]
+name = "Smudgel"
+path = "src/main.rs"
+
+[lib]
+name = "smudgel_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+serde_json = "1"
+base64 = "0.22"
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png", "macos-private-api"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-single-instance = "2"
+tauri-plugin-global-shortcut = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+ed25519-dalek = { version = "2", default-features = false, features = ["std"] }
+base64 = "0.22"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+# The animal itself: QuickJS runs the drawing engine, tiny-skia fills the shapes. macOS still uses a web view.
+[target.'cfg(any(windows, target_os = "linux"))'.dependencies]
+rquickjs = { version = "0.9", default-features = false }
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+x11-dl = "2.21"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_Graphics_Gdi",
+  "Win32_UI_HiDpi",
+  "Win32_UI_Shell",
+  "Win32_System_SystemInformation",
+  "Win32_System_Registry",
+  "Win32_Storage_FileSystem",
+  "Win32_System_Threading",
+  "Win32_System_Power",
+  "Win32_System_Com",
+  "Win32_System_LibraryLoader",
+  "Win32_Security",
+  "Win32_Media_Audio",
+] }
+
+[profile.release]
+lto = true
+strip = true
+codegen-units = 1
+opt-level = "s"
+
+# Everything that runs for each picture is built for speed, the rest for size.
+[profile.release.package.smudgel-desktop]
+opt-level = 3
+[profile.release.package.rquickjs-sys]
+opt-level = 3
+[profile.release.package.tiny-skia]
+opt-level = 3
+[profile.release.package.tiny-skia-path]
+opt-level = 3
