@@ -1180,6 +1180,10 @@ fn run_selftest(cli: &CliArgs) {
     }
 }
 
+fn app_context() -> tauri::Context<tauri::Wry> {
+    tauri::generate_context!()
+}
+
 #[cfg(target_os = "macos")]
 struct SelftestState {
     folder: PathBuf,
@@ -1225,7 +1229,7 @@ fn run_selftest(cli: &CliArgs) {
             builder.build()?;
             Ok(())
         })
-        .run(tauri::generate_context!());
+        .run(app_context());
 
     if let Err(e) = result {
         eprintln!("selftest error: {e}");
@@ -1828,7 +1832,7 @@ pub fn run() {
 
             Ok(())
         })
-        .build(tauri::generate_context!())
+        .build(app_context())
         .expect("error while building Smudgel desktop application")
         .run(|app, event| {
             // Keep running in the tray when the main window is closed!
