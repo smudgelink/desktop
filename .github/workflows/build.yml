@@ -24,9 +24,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - platform: windows-2022
+          - platform: windows-latest
             target: x86_64-pc-windows-msvc
-          - platform: macos-14
+          - platform: macos-latest
             target: universal-apple-darwin
           # The oldest Ubuntu that is supported, so the package also opens on newer ones.
           - platform: ubuntu-22.04
