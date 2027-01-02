@@ -1,0 +1,15 @@
+{
+  "name": "smudgel-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-assets.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "build": "node scripts/sync-assets.mjs && node scripts/build.mjs",
+    "test": "node tests/run-all.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0"
+  }
+}

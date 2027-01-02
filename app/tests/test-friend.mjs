@@ -1,0 +1,39 @@
+// The friend on the desktop, without a screen: node app/tests/test-friend.mjs
+// The real files of the app run in an empty room, as in test-screens.mjs. A friend is called from the menu, caught, brought, and every key on its card is pressed with the pointer.
+import fs from 'node:fs'; import path from 'node:path'; import vm from 'node:vm';
+const web = path.resolve(import.meta.dirname, '../web'), rs = fs.readFileSync(path.resolve(import.meta.dirname, '../src-tauri/src/stage/mod.rs'), 'utf8');
+const order = [...rs.matchAll(/include_str!\("\.\.\/\.\.\/\.\.\/web\/([^"]+)"\)/g)].map(m => m[1]).filter(f => !f.startsWith('shared/')), at = order.indexOf('engine/ink.js');
+const CODE = order.flatMap((f, i) => [new vm.Script(fs.readFileSync(path.join(web, f), 'utf8'), { filename: f }), ...(i === at ? [new vm.Script('__brushes()')] : [])]);
+const cat = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../accept/pets/ready-cat.smudgel'), 'utf8')), fails = []; let checks = 0; const ok = (n, v, x = '') => { checks++; if (!v) fails.push(n + '  ' + JSON.stringify(x)); };
+function desk(screens, set = {}) {
+  let now = 0, p = [screens[0][2] * .55, screens[0][3] * .45, 0], on = screens[0]; const heard = [], shown = {}, settings = { sound: false, hideInFullscreen: true, hideWhileTyping: false, resting: false, toy: 'none', ...set };
+  const state = () => ({ settings, hidden: !!settings.hidden, offscreen: true, overlayMode: 'fullscreen', activePet: settings.soft ? { ...cat, body: { ...cat.body, look: { ...cat.body.look, view: 'above' } } } : cat, activePetId: settings.pet || 'ready:cat', reduceMotion: !!set.calm });
+  const g = { __now: () => now, __log: s => heard.push(s), __colour: () => 1, __begin: (l, w, h) => { shown[l] = { w, h }; }, __draw() {}, __show: (l, x, y) => { shown[l] = { ...shown[l], x, y, on: true }; }, __hide: l => { delete shown[l]; }, __poll() {}, __chirp() {}, __invoke: n => (n === 'get_app_state' ? JSON.stringify(state()) : null) };
+  const box = vm.createContext(g); vm.runInContext('Date.now = () => 1e12 + __now()', box); for (const c of CODE) c.runInContext(box);
+  const step = (b = 0, more = {}) => { const s = screens.find(q => p[0] >= q[0] && p[0] < q[0] + q[2] && p[1] >= q[1] && p[1] < q[1] + q[3]) || on; on = s; now += 1000 / 60; box.__event('platform-tick', JSON.stringify({ pointerX: Math.round(p[0]), pointerY: Math.round(p[1]), pointerOk: true, buttonDown: !!b, monX: s[0], monY: s[1], monW: s[2], monH: s[3], workX: s[0], workY: s[1], workW: s[2], workH: s[3] - 40 * s[4], dpiScale: s[4], screens: screens.length, reduceMotion: !!set.calm, scroll: 0, ...more })); box.__pump(); };
+  const G = s => vm.runInContext(s, box);
+  return { G, shown, heard, settings, step, send: () => box.__event('state-changed', JSON.stringify(state())), treat: (kind, asks = false) => box.__event('treat', JSON.stringify({ kind, asks })), move: (x, y) => { p = [x, y]; }, get p() { return p; }, get screen() { return on; },
+    async ready() { for (let i = 0; i < 20; i++) await null; this.run(2); }, run(secs, until = () => false) { let i = 0; for (; i < secs * 60 && !until(); i++) step(); return i / 60; },
+    // The pointer goes to a key of the card and presses it, by the button the system reports, by the card's own window, or by both as on a real desktop.
+    press(k, how = 'both') { const q = G('Guests.cardAt(__pet.w)'), keys = ['stroke', ...G('Guests.now.offers'), 'free'], i = keys.indexOf(k), s = on, X = q.x + 12 + i * 50 + 22, Y = q.y + q.h - 34; p = [s[0] + X * s[4], s[1] + Y * s[4]]; this.run(.4); if (how !== 'poll') box.__event('card-touch', null); if (how !== 'window') for (let n = 0; n < 5; n++) step(1); this.run(.3); } };
+}
+const hd = [[0, 0, 1920, 1080, 1]], big = [[0, 0, 3840, 2160, 2]], two = [[0, 0, 1920, 1080, 1], [1920, 0, 2560, 1440, 1.25]], phase = d => d.G('Guests.now && Guests.now.phase');
+for (const [name, screens, set] of [['one screen', hd, {}], ['scaled 200%', big, {}], ['soft', hd, { soft: true }], ['with the ball out', hd, { toy: 'ball' }], ['with the firefly', hd, { toy: 'firefly' }]]) for (const how of ['both', 'poll', 'window']) {
+  const d = desk(screens, set); await d.ready(); d.treat('friend'); d.step(); ok(name + ': it came', phase(d) === 'in'); d.treat('friend'); const wait = d.run(45, () => phase(d) === 'present'); ok(name + ': it was brought', phase(d) === 'present', wait); d.run(1);
+  ok(name + ': friend and card are on the screen', d.shown[4]?.on && d.shown[5]?.on, d.shown); const wish = d.G('Guests.now.wish'), wrong = d.G('Guests.now.offers.find(k => k !== Guests.now.wish)'), place = d.G('[Guests.now.p.x, Guests.now.p.y]');
+  d.press('stroke', how); ok(`${name}, ${how}: stroked once`, d.G('Guests.now.strokes') === 1, d.G('Guests.now.strokes')); d.press(wrong, how); d.run(1.6); ok(`${name}, ${how}: refused`, d.G('Guests.now.given') === false); d.press(wish, how); d.run(1.6); ok(`${name}, ${how}: granted`, d.G('Guests.now.given') === true);
+  const stays = d.G('[Guests.now.p.x, Guests.now.p.y]'); ok(name + ': it stays while you use the card', Math.hypot(stays[0] - d.G('Guests.now.meet.gx'), stays[1] - d.G('Guests.now.meet.y')) < 30, [place, stays]); ok(name + ': a press on the card is not a press on your animal', !d.G('__pet.held'));
+  d.press('free', how); ok(`${name}, ${how}: let go`, phase(d) === 'bye', phase(d)); d.run(12, () => !phase(d)); d.run(.2); ok(name + ': gone, and nothing is left on the screen', !phase(d) && !d.shown[4] && !d.shown[5], Object.keys(d.shown)); d.run(40); ok(name + ': your animal falls asleep again', d.G('__pet.asleep')); ok(name + ': no errors', !d.heard.length, d.heard[0]);
+}
+{ // alone for a minute, another screen, hidden, resting, another animal, a pillow, less motion
+  const go = async (s = hd, set = {}) => { const d = desk(s, set); await d.ready(); d.treat('friend'); d.run(45, () => phase(d) === 'present'); d.run(.5); return d; };
+  let d = await go(); d.run(59); ok('a minute alone: still there', phase(d) === 'present'); d.run(14); ok('then it goes home', !phase(d), phase(d));
+  d = await go(two); d.move(2900, 600); d.run(2); const q = d.shown[5]; ok('another screen: the card comes along', q && q.x >= 1920 && q.x + q.w <= 1920 + 2560 + 40, q); const g = d.shown[4]; ok('and the friend', g && g.x + g.w / 2 > 1920, g); d.press('free'); d.run(12); ok('and it can be let go there', !phase(d)); ok('no errors', !d.heard.length, d.heard[0]);
+  d = desk(two); await d.ready(); d.treat('friend'); d.run(3); d.move(2900, 600); d.run(40, () => phase(d) === 'present'); ok('the chase changes screens too', phase(d) === 'present', phase(d));
+  d = await go(); d.settings.resting = true; d.send(); d.run(13); ok('resting: the friend goes', !phase(d), phase(d)); d.treat('friend'); d.run(1); ok('and none comes', !phase(d));
+  d = await go(); d.settings.hidden = true; d.send(); d.run(.5); ok('hidden: nothing stays on the screen', !d.shown[4] && !d.shown[5], Object.keys(d.shown)); d.settings.hidden = false; d.send(); d.run(1); ok('and it is not there afterwards', !phase(d));
+  d = await go(); for (let i = 0; i < 60; i++) d.step(0, { fullscreenActive: true }); ok('full screen: out of sight', !d.shown[4] && !d.shown[5]); d.run(1); ok('and back', d.shown[4]?.on && d.shown[5]?.on, Object.keys(d.shown));
+  d = await go(); d.treat('salmon'); d.run(.5); ok('salmon for yours: the friend goes', phase(d) !== 'present' && d.G('!!__pet.treat')); 
+  d = await go(hd, { calm: true }); ok('less motion: it is simply there', phase(d) === 'present' && d.shown[4]?.on && d.shown[5]?.on, [phase(d), Object.keys(d.shown)]); d.press('stroke'); d.press('free'); d.run(.3); ok('and goes at once', !phase(d) && !d.shown[5]); ok('no errors', !d.heard.length, d.heard[0]);
+}
+console.log(`${checks} checks, ${fails.length} failed`); for (const f of fails.slice(0, 30)) console.log('FAIL', f.slice(0, 400)); process.exitCode = fails.length ? 1 : 0;

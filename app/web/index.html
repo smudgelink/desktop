@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smudgel</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="config.generated.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="engine/ink.js"></script>
+  <script src="engine/look.js"></script>
+  <script src="engine/kinds.js"></script>
+  <script src="engine/gait.js"></script>
+  <script src="engine/pets.js"></script>
+  <script src="engine/made.js"></script>
+  <script src="engine/drawn.js"></script>
+  <script src="engine/above.js"></script>
+  <script src="engine/petfile.js"></script>
+  <script src="engine/trace.js"></script>
+  <script src="engine/antics.js"></script>
+  <script src="engine/treats.js"></script>
+</head>
+<body>
+  <header id="top">
+    <a class="name" href="#animals"><svg class="peek" viewBox="56 36 144 154" width="46" height="49" aria-hidden="true"><path fill-rule="evenodd" d="M66 46c2-9 12-11 18-4l25 29c12-3 26-3 38 0l25-29c6-7 16-5 18 4l10 60c16 34 0 74-34 80-24 6-52 6-76 0-34-6-50-46-34-80zM98 110a17 17 0 1 0 0 34 17 17 0 0 0 0-34zm60 0a17 17 0 1 0 0 34 17 17 0 0 0 0-34z"/></svg><span>Smudgel</span></a>
+    <nav id="nav" data-al="nav" aria-label="Main menu">
+      <div class="pages">
+        <a href="#animals" data-p="animals" aria-current="page" data-t="app.tab.pets">Animals</a>
+        <a href="#settings" data-p="settings" data-t="app.tab.settings">Settings</a>
+      </div>
+      <div class="ends">
+        <button id="off" class="crate" type="button"><i class="lid"></i><i class="lid"></i><i class="gap"></i><span class="face" data-t="hide">Hide animal</span></button>
+        <div class="signs" id="signs" role="radiogroup" data-al="lang" aria-label="Language">
+          <button class="sign" type="button" role="radio" data-lang="en" lang="en" aria-label="English" aria-checked="true"><span class="face"><span class="post">EN</span></span></button>
+          <button class="sign" type="button" role="radio" data-lang="zh" lang="zh" aria-label="中文" aria-checked="false"><span class="face"><span class="post">中</span></span></button>
+          <button class="sign" type="button" role="radio" data-lang="ko" lang="ko" aria-label="한국어" aria-checked="false"><span class="face"><span class="post">한</span></span></button>
+          <button class="sign" type="button" role="radio" data-lang="ja" lang="ja" aria-label="日本語" aria-checked="false"><span class="face"><span class="post">日</span></span></button>
+        </div>
+      </div>
+    </nav>
+    <svg id="tail" aria-hidden="true"><path/></svg>
+  </header>
+
+  <main id="main">
+    <div id="view-animals" class="view">
+    <section id="first-run" class="first-run" hidden aria-labelledby="first-title">
+      <h2 id="first-title" data-t="app.first.title">Your animal is ready</h2>
+      <p data-t="app.first.privacy">It looks at where your pointer is and whether the left button is down. It never reads what you type.</p>
+      <div class="row">
+        <button id="first-import" class="btn main" type="button"><span class="face" data-t="app.first.drop">Drop your pet file here</span></button>
+        <button id="first-pick" class="btn" type="button"><span class="face" data-t="app.first.pick">Pick one</span></button>
+        <button id="first-draw" class="btn" type="button" hidden><span class="face" data-t="app.first.draw">Draw one</span></button>
+      </div>
+      <div id="first-autostart" class="first-ask">
+        <span data-t="app.first.autostart">Start with the computer</span>
+        <div class="row">
+          <button id="first-auto-yes" class="btn" type="button"><span class="face" data-t="app.first.yes">Turn on</span></button>
+          <button id="first-auto-no" class="btn" type="button"><span class="face" data-t="app.first.no">Keep off</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero" aria-label="Active animal">
+      <div class="sheet" id="drop-sheet">
+        <canvas id="paper" aria-label="Active animal preview"></canvas>
+        <span id="drop-label" class="drop-label" hidden data-t="app.sheet.drop">Drop to import</span>
+      </div>
+
+      <div class="hero-meta">
+        <div class="name-row">
+          <label for="pet-name" data-t="app.pet.name">Name</label>
+          <input id="pet-name" type="text" maxlength="24" autocomplete="off" data-ph="app.pet.nameph" placeholder="Give it a name">
+        </div>
+        <p id="pet-status" class="status-line" role="status"></p>
+        <p id="sign-status" class="note-line" hidden></p>
+        <div id="gate-banner" class="note-line" hidden></div>
+        <div class="row">
+          <button id="btn-import" class="btn main" type="button"><span class="face" data-t="app.pet.import">Import file</span></button>
+          <button id="btn-export" class="btn" type="button"><span class="face" data-t="app.pet.export">Export file</span></button>
+          <button id="btn-export-all" class="btn" type="button"><span class="face" data-t="app.pet.exportall">Export all</span></button>
+          <button id="btn-draw" class="btn" type="button" hidden><span class="face" data-t="app.first.draw">Draw one</span></button>
+          <button id="btn-delete" class="btn" type="button" hidden><span class="face" data-t="app.pet.delete">Remove</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="shelf-wrap" aria-label="Animals">
+      <div class="shelf-head">
+        <h2 data-t="app.shelf.ready">Ready animals</h2>
+        <span id="shelf-count" class="count-line"></span>
+      </div>
+      <div class="shelf" id="ready-shelf" role="radiogroup" aria-label="Ready animals"></div>
+      <canvas class="brush-rule" height="10" aria-hidden="true"></canvas>
+
+      <div id="user-shelf-block" hidden>
+        <h2 class="sub-h" data-t="app.shelf.yours">Your animals</h2>
+        <div class="shelf user-shelf" id="user-shelf" role="radiogroup" aria-label="Your animals"></div>
+        <canvas class="brush-rule" height="10" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-tune" aria-label="Tune">
+      <h2 data-t="tune.ready">Ready-made looks</h2>
+      <div class="looks" id="looks"></div>
+      <div class="tune-grid">
+        <div class="colours">
+          <h2 data-t="tune.colour">Colour</h2>
+          <p id="brush" class="note-line" role="status"></p>
+          <div class="swatches" id="swatches" role="radiogroup" data-al="tune.colour" aria-label="Colour"></div>
+          <fieldset id="part-group"><legend class="sr" data-t="tune.part">Part to colour</legend></fieldset>
+          <div class="row"><button id="btn-undo" class="btn" type="button" disabled><span class="face">Undo</span></button></div>
+        </div>
+
+        <div class="sliders" id="sliders"></div>
+
+        <div class="kinds">
+          <fieldset id="style-group"><legend data-t="style.h">How it is drawn</legend></fieldset>
+          <p id="style-say" class="hint" role="status"></p>
+          <fieldset id="mood-group"><legend data-t="tune.mood">Personality</legend></fieldset>
+          <fieldset id="eyes-group"><legend data-t="eyes.pick">Eyes</legend></fieldset>
+          <fieldset id="wear-group"><legend data-t="tune.wear">Wearing</legend></fieldset>
+          <fieldset id="gait-group" hidden><legend data-t="tune.gait">How it moves</legend></fieldset>
+          <div class="row">
+            <button id="btn-reset-look" class="btn" type="button"><span class="face" data-t="app.tune.reset">Reset look</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <div id="view-settings" class="view" hidden>
+      <section id="panel-settings" class="panel" aria-label="Settings">
+        <div class="settings-list">
+          <p id="wayland-note" class="warn-line" hidden data-t="app.set.wayland"></p>
+          <p id="reduce-note" class="note-line" hidden data-t="app.set.reduce"></p>
+
+          <h2 data-t="app.set.now">What it does now</h2>
+          <div class="setting-group">
+            <label class="toggle-row">
+              <input id="set-rest" type="checkbox">
+              <span data-t="app.tray.rest">Rest while I work</span>
+            </label>
+            <p class="hint" data-t="app.set.rest.hint">It goes to the corner, sleeps and leaves your pointer alone.</p>
+          </div>
+          <div class="setting-group">
+            <label class="toggle-row">
+              <input id="set-focus" type="checkbox">
+              <span data-t="app.tray.focus">Quiet for 25 minutes</span>
+            </label>
+            <p class="hint" data-t="app.set.focus.hint">It folds itself into a paper tent in the corner and stays there until the time is up.</p>
+          </div>
+          <div class="setting-group">
+            <label class="toggle-row">
+              <input id="set-reacts" type="checkbox">
+              <span data-t="app.set.reacts">React to this computer</span>
+            </label>
+            <p class="hint" data-t="app.set.reacts.hint">It dances when something plays, swells with the volume, sweats when the processor is busy and sips ink when the battery charges. It reads four numbers and nothing else: no sound, no screen, nothing sent.</p>
+            <p id="reacts-mac" class="hint" data-t="app.set.reacts.mac" hidden>A Mac does not say whether something is playing, so there it cannot dance by itself.</p>
+          </div>
+          <fieldset id="toy-group"><legend data-t="app.set.toy">Toy</legend></fieldset>
+          <p id="toy-hint" class="hint"></p>
+          <fieldset id="give-group"><legend data-t="app.tray.give">Give it</legend></fieldset>
+          <p class="hint" data-t="app.set.give.lay">A pillow or a box stays where your pointer comes to rest, and the animal walks over to it.</p>
+          <p class="hint" data-t="app.set.give.friend">A friend stays until you let it go, or for a minute if you leave it alone. On its card: stroke it, give it one of three things, or open the door.</p>
+          <p id="give-said" class="hint" role="status"></p>
+          <fieldset id="break-group"><legend data-t="app.set.break">Remind me to take a break</legend></fieldset>
+          <p class="hint" data-t="app.set.break.hint">It brings a tiny laptop, shuts it and waits for you. Click it when you take the break. If you do not, it asks again later, and you choose how much later. Only the time you are at the computer counts.</p>
+          <fieldset id="later-group"><legend data-t="app.set.later">If you do not answer, ask again</legend></fieldset>
+          <div class="setting-group">
+            <label for="set-call" data-t="app.set.call">What it calls you</label>
+            <input id="set-call" type="text" maxlength="16" autocomplete="off" aria-describedby="call-hint">
+            <p id="call-hint" class="hint" data-t="app.set.call.hint">It thinks of this name when it asks for a break. Leave it empty and it thinks of tea. The name stays on this computer.</p>
+          </div>
+          <div class="row"><button id="btn-break" class="btn" type="button"><span class="face" data-t="app.set.break.try">Show me</span></button></div>
+
+          <div class="setting-group">
+            <label class="toggle-row">
+              <input id="set-sound" type="checkbox">
+              <span data-t="app.set.sound">Small sounds</span>
+            </label>
+            <p class="hint" data-t="app.set.sound.hint">A chirp when you click, and one when the volume changes.</p>
+          </div>
+
+          <h2 data-t="app.set.when">When it shows up</h2>
+          <label class="toggle-row">
+            <input id="set-autostart" type="checkbox">
+            <span data-t="app.set.autostart">Start with the computer</span>
+          </label>
+
+          <div class="setting-group">
+            <label for="set-hotkey" data-t="app.set.hotkey">Hotkey to hide</label>
+            <div class="hotkey-row">
+              <input id="set-hotkey" type="text" value="Ctrl+Alt+H" autocomplete="off">
+              <button id="btn-save-hotkey" class="btn" type="button"><span class="face" data-t="app.set.hotkey.set">Set hotkey</span></button>
+            </div>
+            <p id="hotkey-status" class="hint" role="status"></p>
+          </div>
+
+          <label class="toggle-row">
+            <input id="set-fullscreen" type="checkbox">
+            <span data-t="app.set.fullscreen">Hide in full screen</span>
+          </label>
+
+          <div class="setting-group">
+            <label class="toggle-row">
+              <input id="set-typing" type="checkbox">
+              <span data-t="app.set.typing">Hide while typing</span>
+            </label>
+            <p class="hint" data-t="app.set.typing.hint">Compares last input time with pointer movement. No key is ever read.</p>
+          </div>
+
+          <label class="toggle-row">
+            <input id="set-capture" type="checkbox">
+            <span data-t="app.set.capture">Show in screenshots and recordings</span>
+          </label>
+
+          <div id="gate-settings" class="setting-group" hidden></div>
+
+          <h2 data-t="app.reads.h">What the app reads</h2>
+          <p class="hint" data-t="app.reads.1"></p>
+          <p class="hint" data-t="app.reads.4"></p>
+
+          <h2 data-t="app.off.h">Taking it off again</h2>
+          <p id="off-how" class="hint"></p>
+          <p id="storage-path" class="hint"></p>
+          <div class="row">
+            <button id="btn-apps" class="btn" type="button" hidden><span class="face" data-t="app.off.apps">Open Windows apps list</span></button>
+            <button id="btn-folder" class="btn" type="button"><span class="face" data-t="app.off.folder">Open that folder</span></button>
+            <button id="btn-erase" class="btn" type="button"><span class="face" data-t="app.off.erase">Delete everything</span></button>
+          </div>
+          <p id="off-status" class="hint" role="status"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="conflict-dialog" class="dialog">
+    <h2 data-t="app.conflict.title">Same ID, different animal</h2>
+    <p id="conflict-body"></p>
+    <div class="row">
+      <button id="conflict-replace" class="btn main" type="button"><span class="face"></span></button>
+      <button id="conflict-keep" class="btn" type="button"><span class="face" data-t="app.conflict.keep">Keep both</span></button>
+      <button id="conflict-cancel" class="btn" type="button"><span class="face" data-t="app.conflict.cancel">Cancel</span></button>
+    </div>
+  </dialog>
+
+  <dialog id="erase-dialog" class="dialog" aria-labelledby="erase-title">
+    <h2 id="erase-title" data-t="app.off.ask">Delete everything?</h2>
+    <p id="erase-body"></p>
+    <div class="row">
+      <button id="erase-no" class="btn main" type="button"><span class="face" data-t="app.off.keep">Keep my animals</span></button>
+      <button id="erase-yes" class="btn" type="button"><span class="face" data-t="app.off.erase">Delete everything</span></button>
+    </div>
+  </dialog>
+
+  <script src="head.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

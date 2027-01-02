@@ -1,0 +1,7 @@
+// reach() promises how much room a shadow needs. The shadow itself is caught here and compared, whichever way the animal turns.
+import test from 'node:test'; import assert from 'node:assert/strict'; import './load.mjs';
+const world = () => ({ W: 2000, H: 2000, px: 0, py: 0, has: false, sv: 0, spot: '#fff', reduce: false, marks: [], print() {}, scratch() {}, web() {}, doodle() {} });
+const pen = (b) => new Proxy({}, { get: (o, k) => (k === 'ellipse' ? (x, y, a, c, t) => { const X = Math.hypot(a * Math.cos(t), c * Math.sin(t)), Y = Math.hypot(a * Math.sin(t), c * Math.cos(t)); b.side = Math.max(b.side, Math.abs(x - 1000 - X), Math.abs(x - 1000 + X)); b.down = Math.max(b.down, y - 1000 + Y); } : () => {}), set: () => true });
+test('a soft shadow never reaches further than reach() says', () => {
+  for (const k of [...Pets.order, ...Object.keys(Kinds.KINDS)]) for (const S of [.4, 1, 2]) { const p = new Pets.Pet(Pets.order.includes(k) ? k : 'made', world(), S); p.dress({ animal: Pets.order.includes(k) ? k : 'made', ...(Pets.order.includes(k) ? {} : { made: Kinds.made(k) }), view: 'above' }, true); p.S = S; p.place(1000, 1000); const b = { side: 0, down: 0 }, r = p.reach(); for (let i = 0; i < 12; i++) { p.yaw = i / 12 * Math.PI * 2; p.shadow(pen(b), p.S * p.u, 0); } assert.ok(b.down > 0, k + ' draws a shadow'); assert.ok(b.down <= r.down + .5 && b.side <= r.side + .5, `${k} at ${S}: ${JSON.stringify(b)} against ${JSON.stringify(r)}`); }
+});

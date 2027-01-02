@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Smudgel Overlay</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #live {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      pointer-events: none;
+    }
+  </style>
+  <script src="config.generated.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="engine/ink.js"></script>
+  <script src="engine/look.js"></script>
+  <script src="engine/kinds.js"></script>
+  <script src="engine/gait.js"></script>
+  <script src="engine/pets.js"></script>
+  <script src="engine/made.js"></script>
+  <script src="engine/drawn.js"></script>
+  <script src="engine/above.js"></script>
+  <script src="engine/petfile.js"></script>
+  <script src="engine/trace.js"></script>
+  <script src="engine/antics.js"></script>
+  <script src="engine/treats.js"></script>
+  <script src="engine/toys.js"></script>
+  <script src="engine/guests.js"></script>
+</head>
+<body>
+  <canvas id="live"></canvas>
+  <script src="overlay.js"></script>
+</body>
+</html>
